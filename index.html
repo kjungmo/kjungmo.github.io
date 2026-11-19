@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jung Mo Kang — Robotics Software Engineer</title>
-  <meta name="description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, SLAM and navigation; four 2026 preprints and six open-source robotics projects.">
+  <title>Jung Mo Kang | Robotics Software Engineer</title>
+  <meta name="description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
   <link rel="canonical" href="https://kjungmo.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kjungmo.github.io/">
-  <meta property="og:title" content="Jung Mo Kang — Robotics Software Engineer">
-  <meta property="og:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, SLAM and navigation; four 2026 preprints and six open-source robotics projects.">
+  <meta property="og:title" content="Jung Mo Kang | Robotics Software Engineer">
+  <meta property="og:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Jung Mo Kang — Robotics Software Engineer">
-  <meta name="twitter:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, SLAM and navigation; four 2026 preprints and six open-source robotics projects.">
+  <meta name="twitter:title" content="Jung Mo Kang | Robotics Software Engineer">
+  <meta name="twitter:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
 
+  <meta name="color-scheme" content="dark light">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,9 +37,9 @@
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Primary">
         <ul class="nav-list">
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#open-source">Open Source</a></li>
-          <li><a href="#field-work">Field Work</a></li>
-          <li><a href="#how-i-work">How I Work</a></li>
+          <li><a href="#field-work">Selected Work</a></li>
           <li><a href="#writing">Writing</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -58,26 +59,21 @@
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-h1">
       <div class="container">
-        <p class="hero-eyebrow reveal">ROS 2 · C++20 · SLAM &amp; NAVIGATION · AI-NATIVE DEV SYSTEMS</p>
+        <p class="hero-eyebrow reveal">ROS 2 · C++20 · NAVIGATION · AI&#8209;NATIVE DEV SYSTEMS</p>
         <h1 id="hero-h1" class="reveal">Jung Mo Kang</h1>
-        <p class="role reveal">Robotics Software Engineer<span class="role-sep">·</span><span class="role-years">6 yrs</span></p>
-        <p class="hero-available reveal"><span class="dot" aria-hidden="true"></span><span>Open to conversations about robotics software, ROS 2 architecture, and AI-native engineering practice.</span></p>
-        <p class="lead reveal">I build autonomous mobile robots, and the engineering system around foundation models that lets them ship safely.</p>
+        <p class="role reveal">Robotics Software Engineer</p>
+        <p class="lead reveal">I build software for autonomous mobile robots, from the C++ core to the customer's control system, and take it to the field. I also build the engineering system around AI coding tools that keeps that work safe to ship.</p>
         <div class="hero-ctas reveal">
-          <a class="btn btn-primary" href="#open-source">
+          <a class="btn btn-primary btn-download" href="assets/Jung-Mo-Kang-Resume.pdf" download>
+            Download résumé (PDF)
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><polyline points="7 11 12 16 17 11"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="#open-source">
             View my open source
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
-          <a class="btn btn-secondary" href="writing/fm-engineering.html">Read: how I engineer with FMs</a>
         </div>
-        <div class="proof-strip reveal">
-          <span class="proof-label">Open source</span>
-          <a href="https://github.com/kjungmo/prism_loc">prism_loc</a><span class="proof-sep" aria-hidden="true">·</span>
-          <a href="https://github.com/kjungmo/strata">strata</a><span class="proof-sep" aria-hidden="true">·</span>
-          <a href="https://github.com/kjungmo/compass">compass</a><span class="proof-sep" aria-hidden="true">·</span>
-          <a href="https://github.com/kjungmo/se-mppi-nav2">se-mppi-nav2</a><span class="proof-sep" aria-hidden="true">·</span>
-          <a href="https://github.com/kjungmo/amr_stack">amr_stack</a>
-        </div>
+        <p class="hero-meta reveal">Résumé: 2 pages, English.</p>
         <div class="hero-links reveal">
           <a href="https://github.com/kjungmo">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
@@ -99,17 +95,59 @@
     <section class="stats" aria-label="At a glance">
       <div class="container">
         <div class="stat">
-          <div class="num">6 yrs</div>
-          <div class="label">building and field-deploying robot software</div>
+          <div class="num">5+ yrs</div>
+          <div class="label">of engineering, mostly robot software</div>
         </div>
         <div class="stat">
           <div class="num">4</div>
-          <div class="label">first-author preprints published in 2026</div>
+          <div class="label">preprints posted in 2026, not yet peer-reviewed</div>
         </div>
         <div class="stat">
           <div class="num">5</div>
           <div class="label">open-source robotics projects, all public</div>
         </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" id="exp-title">Experience</h2>
+          <p class="section-intro">Employer and client names are left out here and can be shared in conversation. Two stretches of work, newest first; project details are under Selected Work.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <p class="tl-date">2026.04-present</p>
+            <h3 class="tl-title">Robotics company: delivery robots</h3>
+            <p class="tl-role">Senior Researcher</p>
+            <p class="tl-scope">Delivery-robot platform: a next-generation C++20 robot software platform with ROS 2 at the boundary, applied to indoor-outdoor delivery robots. I design and verify the core, ported its packages to ROS 2 Humble, and built a tool that turns architectural drawings into robot maps.</p>
+            <div class="tl-links">
+              <a href="#fw-platform">C++20 core and ROS 2</a>
+              <a href="#fw-cad">CAD drawings to robot maps</a>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-date">2020.12-2025.12</p>
+            <h3 class="tl-title">Robotics company: service, logistics and airport robots</h3>
+            <p class="tl-role">Researcher to Senior Researcher</p>
+            <p class="tl-scope">Autonomy software, control-system integration and field work for factory logistics AMRs, serving robots and airport guide robots, plus Windows tools for a 3D vision sensor in the first year. I worked where the robot meets the systems around it: a customer's control system, an external control server, PLC signals and operator apps.</p>
+            <div class="tl-links">
+              <a href="#fw-airport">Airport guide robot</a>
+              <a href="#fw-factory">Factory logistics AMR</a>
+              <a href="#fw-serving">Serving robots</a>
+              <a href="#fw-vision">3D vision sensor tools</a>
+            </div>
+          </li>
+        </ol>
+
+        <p class="exp-actions reveal">
+          <a class="btn btn-secondary btn-download" href="assets/Jung-Mo-Kang-Resume.pdf" download>
+            Download résumé (PDF)
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><polyline points="7 11 12 16 17 11"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
+          </a>
+        </p>
       </div>
     </section>
 
@@ -202,105 +240,91 @@
     <section class="section section--band" id="field-work" aria-labelledby="fw-title">
       <div class="container">
         <div class="section-head reveal">
-          <h2 class="section-title" id="fw-title">Production robotics, delivered on-site</h2>
-          <p class="section-intro">Client and employer names withheld. What “on-site” meant here: months of bring-up on the factory floor, crash triage against real hardware, and pilots carried into commercial rollout.</p>
+          <h2 class="section-title" id="fw-title">Selected work, delivered on-site</h2>
+          <p class="section-intro">Client and employer names withheld. What “on-site” meant here: trips to an overseas factory and to an airport, exception tracing with field logs and gdb, and fixes made against real hardware.</p>
         </div>
 
         <div class="grid grid-field">
-          <article class="card entry reveal">
-            <h3 class="entry-title">Delivery-robot platform: C++20 core + ROS 2</h3>
-            <p class="entry-role">Current work. Core design and verification; led the ROS 2 Humble port</p>
+          <article class="card entry reveal" id="fw-platform">
+            <h3 class="entry-title">Delivery-robot platform: C++20 core and ROS 2</h3>
+            <p class="entry-role">Core design and verification; ROS 2 Humble port</p>
+            <p class="entry-period">2026.04-present</p>
             <ul class="bullets">
-              <li>Designed and verified a middleware-decoupled C++20 robot core for indoor-outdoor delivery robots: comms, task execution, layered config, logging and telemetry, health monitoring, and a motion-authority gate, with ROS 2 kept at a boundary layer.</li>
-              <li>Picked the IPC by measuring three candidates under identical conditions on Jetson Orin (large-map request latency, message loss, CPU load) and adopted shared memory; long-run tests after adoption showed no shared-memory leaks and no event loss.</li>
-              <li>Led the ROS 2 Humble port: 14 core packages moved from Jazzy/24.04 with zero functional-test failures, and 4 legacy ROS 1 driver packages swept with AI multi-agent review, defect fixes (including critical ones) applied after my review (2 build-verified, pre-vehicle-validation).</li>
-              <li>On the real vehicle: control-period recovery plus a braking governor, stopping distance measured over three runs at 1.0 m/s, and hard-stop frequency reduced on close wall-following passes (same-day two-run comparison).</li>
+              <li>Designed and verified a middleware-decoupled C++20 robot core for indoor-outdoor delivery robots: communication, task execution, configuration, logging, alarms and health monitoring, with ROS 2 kept at a boundary layer.</li>
+              <li>Picked the IPC layer by measuring three candidates under identical conditions on a Jetson AGX Orin (large-map request latency, message loss, CPU time) and adopted shared memory.</li>
+              <li>Ported the core packages to ROS 2 Humble. For the robot drivers, I ran an AI multi-agent review over the full code of four robot drivers, checked the findings, and fixed confirmed defects in pull requests before porting; a colleague also added commits to those pull requests.</li>
+              <li>Driving: restored the control period and added a braking governor, field-tested at 1.0 m/s. Separately, close wall-following passes were changed to slow down instead of hard-stopping, which cut hard stops in a same-day two-run comparison. A new local planner and a narrow-passage mode are not field-tested yet.</li>
             </ul>
-            <p class="entry-note">Implementation uses AI coding tools; design, interface definitions, test conditions, code review, and verification are mine. Localization and mapping modules are a colleague's.</p>
+            <p class="entry-note">Ported driver code sits on branches, not main. Only some drivers are confirmed to build, and none is field-tested. Localization and mapping modules are a colleague's.</p>
             <div class="card-chips chips">
               <span class="chip">C++20</span><span class="chip">ROS 2</span><span class="chip">iceoryx2</span><span class="chip">Jetson Orin</span>
             </div>
           </article>
-
-          <article class="card entry reveal">
+          <article class="card entry reveal" id="fw-cad">
             <h3 class="entry-title">CAD drawings to robot maps</h3>
-            <p class="entry-role">Site-deployment tooling, built solo</p>
+            <p class="entry-role">Map tooling for site setup</p>
+            <p class="entry-period">2026.09-10</p>
             <ul class="bullets">
-              <li>Built a tool chain that turns construction CAD drawings of a large residential complex into fleet-control map layers (GeoJSON, SVG, PNG+YAML) and ROS occupancy maps, classifying walls, doors, auto-doors, and tactile paving from layer-name and shape rules.</li>
-              <li>Registered CAD, SLAM, and LiDAR data in one frame with an independent cross-check, and wrote the format spec for the fleet-control map files. Drawing cleanup and layer classification run automatically; map export is a separate step, and complex setup plus per-floor verification stay manual.</li>
-              <li>Handed over as tools plus manuals: a rerun following only the manuals reproduced the drawing-cleanup output pixel-for-pixel. The same CAD output seeds a MuJoCo simulation world (auto-doors included) with pedestrian scenarios. Not yet applied to the real vehicle, the fleet-control program, or other sites.</li>
+              <li>Built a tool chain that turns architectural CAD drawings into fleet-control map layers (GeoJSON, SVG, PNG+YAML) and ROS occupancy maps, classifying walls, doors, auto-doors and tactile paving from layer-name and shape rules.</li>
+              <li>Registered CAD, SLAM and LiDAR data in one frame and wrote the format spec for the fleet-control map files. Drawing cleanup and layer classification run automatically (map export is separate); site setup and per-floor checks stay manual.</li>
+              <li>Handed over as tools plus manuals: a rerun that followed only the manuals reproduced the drawing-cleanup output. The same CAD output seeds a MuJoCo simulation world, auto-doors included.</li>
             </ul>
+            <p class="entry-note">Not yet applied to a real robot, the fleet-control program or other sites.</p>
             <div class="card-chips chips">
               <span class="chip">CAD</span><span class="chip">occupancy maps</span><span class="chip">GeoJSON</span><span class="chip">MuJoCo</span>
             </div>
           </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">Factory logistics automation: AMR fleet</h3>
-            <p class="entry-role">AMR software engineer, on-site deployment</p>
+          <article class="card entry reveal" id="fw-airport">
+            <h3 class="entry-title">Airport guide robot: external fleet-control integration and Android SDK</h3>
+            <p class="entry-role">Robot-side SDK, API and vendor coordination</p>
+            <p class="entry-period">2024.10-2025.12</p>
             <ul class="bullets">
-              <li>Built ROS-based AMR autonomy and the fleet-side ACS bridge protocol (WebSocket) connecting robots to the plant control system.</li>
-              <li>Automated mass installation and mapping/logging workflows, making the robot rollout at an overseas factory repeatable. The protocol carried the project into commercial rollout.</li>
-              <li>Lived on-site for months of bring-up: crash triage with gdb, alarm-code and charging-sequence fixes on real hardware.</li>
+              <li>Turned the control vendor's requirements into the robot-side interface and agreed it with the vendor: status period, arrival-to-idle transition, estimated arrival time, waypoints, and the resume policy after an emergency stop.</li>
+              <li>Took the Kotlin SDK over after an outsourced first version, continued it in 2025 (80 commits) and released v2.0 to v2.3.3: waypoint driving, alarm codes, docking and self-diagnosis reports, and video streaming. Wrote the robot-side API docs (v0.1 to v0.3).</li>
+              <li>In 2025.09 on site, found why robots did not move from arrival to idle: a legacy GUI module's wait setting was active together with the airport's wait setting. Turned that module off. Separately, negotiated a polling-period change with the vendor after arrivals fell between polls.</li>
+              <li>Wrote the outsourcing call, analyzed 7 of the 15 applicant teams and reviewed the delivered work. 39 days on site. Also defined the operational error-code scheme (subsystem and severity bands) and applied it to the airport module.</li>
             </ul>
-            <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">WebSocket</span><span class="chip">on-site</span>
-            </div>
-          </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">Serving robots at scale</h3>
-            <p class="entry-role">Feature development, maintenance, field debugging</p>
-            <ul class="bullets">
-              <li>Maintained and extended C++ autonomy features across 50+ robots serving in restaurants and cafés; multi-robot showcases at industry exhibitions.</li>
-              <li>Built a web app for assembly-conformance QA (Node.js/Express + ROS bridge) that sharply cut manual inspection time, and mass-production Ubuntu images for repeatable manufacturing.</li>
-            </ul>
-            <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">Node.js</span><span class="chip">manufacturing</span>
-            </div>
-          </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">Autonomous mobility-assistance chair</h3>
-            <p class="entry-role">Bring-up → autonomy → certification</p>
-            <ul class="bullets">
-              <li>Brought a rider-carrying autonomous chair from bare hardware to a drivable, obstacle-avoiding system; tuned avoidance path planning for safety around people.</li>
-              <li>Passed public-institution certification testing, cleared for real-site service in a public museum setting.</li>
-            </ul>
-            <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">motion planning</span><span class="chip">certification</span>
-            </div>
-          </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">Airport guide robot: fleet-control integration + Android SDK</h3>
-            <p class="entry-role">Robot-side SDK, API, and vendor coordination</p>
-            <ul class="bullets">
-              <li>Owned the robot-side SDK and API between the robots and an external vendor's fleet-control server: took the Kotlin SDK over after an outsourced first implementation, developed it onward (80 commits), and shipped v2.0 to v2.3.3 with waypoint driving, alarm codes, docking and self-diagnosis reporting, person following, and video streaming.</li>
-              <li>Wrote the robot-side API docs (v0.1 to v0.3) and coordinated the integration contract with the vendor: status polling, arrival-to-idle transition, ETA, waypoints, resume-after-E-stop. Reproduced an arrival-state miss on site and fixed its cause, a legacy GUI wait setting overriding the site configuration.</li>
-              <li>39 days on-site at the airport; selected, managed, and reviewed the outsourced developer. Also designed the robots' operational error-code scheme (subsystem and severity bands).</li>
-            </ul>
+            <p class="entry-note">The fleet-control server was built by the vendor.</p>
             <div class="card-chips chips">
               <span class="chip">Kotlin</span><span class="chip">Android</span><span class="chip">SDK</span><span class="chip">fleet integration</span>
             </div>
           </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">Autonomous cart PoC</h3>
-            <p class="entry-role">Sensor integration &amp; driving tuning (3-person software team)</p>
+          <article class="card entry reveal" id="fw-factory">
+            <h3 class="entry-title">Factory logistics AMR: control-system integration</h3>
+            <p class="entry-role">Robot-side control-system bridge and field exception fixes</p>
+            <p class="entry-period">2022.11-2024.04</p>
             <ul class="bullets">
-              <li>On an existing platform: integrated new sensors, added side-sensing deceleration on turns, tuned StopNGo, and handed over site mapping to operators.</li>
+              <li>Agreed manual/auto mode, cancel and pause, and completion-report rules with the customer before coding. Built the robot-side bridge between the customer's control system (XML) and ROS, and translated PLC return signals into control-system states.</li>
+              <li>Added connection-loss alarms for the control system and the bridge; the control-system alarm clears itself on reconnect.</li>
+              <li>Fixed field exceptions: manual charge reporting, a charge-retry timing conflict, duplicate abort handling and tangled alarm clears. About 19 days on site at an overseas plant in 2023.06, plus remote support, tracing with field logs and gdb.</li>
             </ul>
+            <p class="entry-note">The control system is the customer's; the PLC and hardware came from partners.</p>
             <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">PoC</span><span class="chip">sensors</span>
+              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">XML</span><span class="chip">PLC</span>
             </div>
           </article>
-
-          <article class="card entry reveal">
-            <h3 class="entry-title">3D vision sensor applications</h3>
-            <p class="entry-role">Application engineer</p>
+          <article class="card entry reveal" id="fw-serving">
+            <h3 class="entry-title">Serving robots: slow-down and stop control, assembly tooling</h3>
+            <p class="entry-role">Feature development and field debugging</p>
+            <p class="entry-period">2022</p>
             <ul class="bullets">
-              <li>Built the C# WinForms control and logging application for an in-house 3D vision sensor and integrated the existing C++ encryption library and on-site PLC.</li>
+              <li>Built a distance-band speed controller (emergency, stop, slow, free) with acceleration limits and emergency braking. Version 1.0 was an internal baseline in 2022.08; deployment parameters were tidied in 2022.12.</li>
+              <li>Built the assembly inspection GUI that checks motors, sensors and LEDs after a robot is assembled (Electron, Node.js, rosbridge) with a colleague who made some screens, and wrote its one-click update's status checks and update script.</li>
+              <li>Wrote an over-the-air update prototype (2022.04), a different job from the one-click update.</li>
+              <li>Set up Ubuntu install images and Debian package naming and build rules.</li>
+            </ul>
+            <p class="entry-note">No after-change measurement exists for the speed controller, and the OTA prototype has no field deployment record.</p>
+            <div class="card-chips chips">
+              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">Electron</span><span class="chip">Debian</span>
+            </div>
+          </article>
+          <article class="card entry reveal" id="fw-vision">
+            <h3 class="entry-title">3D vision sensor: Windows tools</h3>
+            <p class="entry-role">Researcher, Windows tools</p>
+            <p class="entry-period">2020.12-2021.10</p>
+            <ul class="bullets">
+              <li>Added a multilingual UI structure and a log-level system to a C# WinForms inspection program, and wrote license key generation and validation on top of an existing C++ encryption library.</li>
+              <li>Wrote a one-way relay that passes a PLC value between two PCs over TCP; it ran at a customer site. Supported productization: assembly checks and guides.</li>
             </ul>
             <div class="card-chips chips">
               <span class="chip">C#</span><span class="chip">C++</span><span class="chip">.NET</span><span class="chip">PLC</span>
@@ -316,7 +340,7 @@
        <div class="how-layout">
         <div class="section-head reveal">
           <h2 class="section-title" id="how-title">The system around the model</h2>
-          <p class="section-intro">What sets my work apart is not that I use foundation models. It is the engineering system I build around them, proven on a safety-critical robot codebase.</p>
+          <p class="section-intro">What sets my work apart is not that I use foundation models. It is the engineering system I build around them, applied on a robot codebase.</p>
         </div>
 
         <div class="grid grid-how">
@@ -334,7 +358,7 @@
           </div>
           <div class="how-item reveal">
             <h3 class="how-title">Judgment about model limits</h3>
-            <p class="how-body">Model output is grounded against real-robot behavior before it is trusted; models are selected per task for reliability; my own FM usage is logged and self-audited.</p>
+            <p class="how-body">Model output is checked against tests, logs and, where a field test exists, real-robot behavior before I accept it; models are selected per task for reliability; my own FM usage is logged and self-audited.</p>
           </div>
         </div>
        </div>
@@ -347,25 +371,26 @@
     <section class="section section--band section--tight" id="writing" aria-labelledby="writing-title">
       <div class="container">
         <div class="section-head reveal">
-          <h2 class="section-title" id="writing-title">Writing &amp; case studies</h2>
+          <h2 class="section-title" id="writing-title">Writing</h2>
           <p class="section-intro">Long-form on how I engineer, and a deep dive on one flagship project: architecture, contracts, and the tradeoffs behind them.</p>
         </div>
 
-        <div class="writing-grid">
-          <article class="featured reveal">
-            <p class="featured-label">FEATURED WRITEUP</p>
-            <h3 class="featured-title">How I Engineer with Foundation Models on a Safety-Critical Robot</h3>
-            <p class="featured-dek">Not the prompts: the pipeline, the gates, and the judgment. How a safety-critical robot platform ships fast without losing quality.</p>
-            <a class="featured-cta" href="writing/fm-engineering.html">Read the article →</a>
-          </article>
-
-          <article class="featured reveal">
-            <p class="featured-label">CASE STUDY</p>
-            <h3 class="featured-title">Inside prism_loc: one map→odom contract for three localizers</h3>
-            <p class="featured-dek">Why the estimator cores stay middleware-free, how a single map→odom contract lets 2D MCL, 3D NDT-MCL, and ESKF fusion swap in place, and what that costs.</p>
-            <a class="featured-cta" href="writing/prism-loc-localization.html">Read the case study →</a>
-          </article>
-        </div>
+        <ul class="post-list">
+          <li class="post-item reveal">
+            <a class="post-link" href="writing/fm-engineering.html">
+              <span class="post-meta"><span class="post-kind">ESSAY</span><br>2026</span>
+              <span class="post-title">How I Engineer with Foundation Models on a Robot Codebase</span>
+              <span class="post-dek">Not the prompts: the pipeline, the gates, and the judgment.</span>
+            </a>
+          </li>
+          <li class="post-item reveal">
+            <a class="post-link" href="writing/prism-loc-localization.html">
+              <span class="post-meta"><span class="post-kind">CASE STUDY</span><br>2026</span>
+              <span class="post-title">Inside prism_loc: one map→odom contract for three localizers</span>
+              <span class="post-dek">Why the estimator cores stay middleware-free, how one contract lets three localizers swap in place, and what that costs.</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -378,15 +403,15 @@
 
         <div class="about-grid">
           <div class="about-bio reveal">
-            <p>I'm a robotics software engineer with six years building and deploying autonomous mobile robots across smart-factory, logistics, mobility-assistance, airport, and food-service settings.</p>
-            <p>I solve at the system level: onboard autonomy, fleet and control-system integration, GUIs, and communication protocols, not just at the code level. Right now I design and verify the C++20 core of a next-generation delivery-robot platform and led its ROS 2 Humble port. Implementation uses AI coding tools; design, interface definitions, test conditions, code review, and real-vehicle verification are mine. Before software, I trained in international trade, and I bring that domain-first habit of thinking to engineering.</p>
+            <p>I'm a robotics software engineer in my sixth year, building and field-testing robot software for factory logistics, serving, airport guide and delivery robots.</p>
+            <p>I solve at the system level: onboard autonomy, fleet and control-system integration, GUIs, and communication protocols, not just at the code level. Right now I design and verify the C++20 core of a next-generation delivery-robot platform and ported its core packages to ROS 2 Humble. Implementation uses AI coding tools; design, interface definitions, test conditions, code review, and verification are mine. Before software, I studied German and business and earned trade certifications, and I bring that domain-first habit of thinking to engineering.</p>
             <p>What drives me is turning robots from research demos into products that actually work on the floor.</p>
           </div>
           <div class="about-side reveal">
             <div class="about-block">
               <h3>Core stack</h3>
               <div class="chips">
-                <span class="chip">C++20</span><span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">Kotlin</span><span class="chip">SLAM &amp; navigation</span><span class="chip">Nav2 (personal projects)</span><span class="chip">shared-memory IPC</span><span class="chip">Jetson</span><span class="chip">Linux</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">multi-agent AI tooling</span>
+                <span class="chip">C++20</span><span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">Kotlin</span><span class="chip">Navigation</span><span class="chip">LiDAR localization (personal projects)</span><span class="chip">Nav2 (personal projects)</span><span class="chip">shared-memory IPC</span><span class="chip">Jetson</span><span class="chip">Linux</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">multi-agent AI tooling</span>
               </div>
             </div>
             <div class="about-block">

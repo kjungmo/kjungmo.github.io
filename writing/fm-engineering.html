@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How I Engineer with Foundation Models on a Safety-Critical Robot — Jung Mo Kang</title>
-  <meta name="description" content="A look at the development system I built around an AI coding workflow — not the prompts, but the pipeline, the gates, and the judgment.">
+  <title>How I Engineer with Foundation Models on a Robot Codebase | Jung Mo Kang</title>
+  <meta name="description" content="A look at the development system I built around an AI coding workflow: not the prompts, but the pipeline, the gates, and the judgment.">
   <link rel="canonical" href="https://kjungmo.github.io/writing/fm-engineering.html">
 
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://kjungmo.github.io/writing/fm-engineering.html">
-  <meta property="og:title" content="How I Engineer with Foundation Models on a Safety-Critical Robot — Jung Mo Kang">
-  <meta property="og:description" content="A look at the development system I built around an AI coding workflow — not the prompts, but the pipeline, the gates, and the judgment.">
+  <meta property="og:title" content="How I Engineer with Foundation Models on a Robot Codebase | Jung Mo Kang">
+  <meta property="og:description" content="A look at the development system I built around an AI coding workflow: not the prompts, but the pipeline, the gates, and the judgment.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="How I Engineer with Foundation Models on a Safety-Critical Robot — Jung Mo Kang">
-  <meta name="twitter:description" content="A look at the development system I built around an AI coding workflow — not the prompts, but the pipeline, the gates, and the judgment.">
+  <meta name="twitter:title" content="How I Engineer with Foundation Models on a Robot Codebase | Jung Mo Kang">
+  <meta name="twitter:description" content="A look at the development system I built around an AI coding workflow: not the prompts, but the pipeline, the gates, and the judgment.">
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 
@@ -36,9 +36,9 @@
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Primary">
         <ul class="nav-list">
+          <li><a href="../index.html#experience">Experience</a></li>
           <li><a href="../index.html#open-source">Open Source</a></li>
-          <li><a href="../index.html#field-work">Field Work</a></li>
-          <li><a href="../index.html#how-i-work">How I Work</a></li>
+          <li><a href="../index.html#field-work">Selected Work</a></li>
           <li><a href="../index.html#writing">Writing</a></li>
           <li><a href="../index.html#about">About</a></li>
           <li><a href="../index.html#contact">Contact</a></li>
@@ -55,26 +55,26 @@
   <main id="main" class="article-wrap">
     <div class="container">
       <article class="article">
-        <h1>How I Engineer with Foundation Models on a Safety-Critical Robot</h1>
-        <p class="dek">A look at the development system I built around an AI coding workflow — not the prompts, but the pipeline, the gates, and the judgment.</p>
+        <h1>How I Engineer with Foundation Models on a Robot Codebase</h1>
+        <p class="dek">A look at the development system I built around an AI coding workflow: not the prompts, but the pipeline, the gates, and the judgment.</p>
         <p class="byline">Jung Mo Kang<span class="byline-sep" aria-hidden="true">·</span><span class="byline-meta">2026</span><span class="byline-sep" aria-hidden="true">·</span><span class="byline-meta">5 min read</span></p>
 
-        <p>There are two crowds in software right now: people who use foundation models (FMs) as autocomplete, and people who do hard systems work. The interesting place is the intersection — engineers who <em>orchestrate</em> models <strong>and</strong> ship real-time code that runs on a real machine. That intersection is where I work.</p>
+        <p>There are two crowds in software right now: people who use foundation models (FMs) as autocomplete, and people who do hard systems work. The interesting place is the intersection: engineers who <em>orchestrate</em> models <strong>and</strong> ship real-time code that runs on a real machine. That intersection is where I work.</p>
 
-        <p>For the past several months I've been working on a multi-year replatforming of a robot stack onto a modular, middleware-agnostic ROS 2 platform in C++20, where I design and verify the core and led the ROS 2 Humble port — safety-critical software with real motion authority. I used foundation models to move fast on it. But "used AI" undersells what actually made it work. What made it work was the <strong>engineering system I built around the models</strong>. Here's how it fits together.</p>
+        <p>For the past several months I've been working on a next-generation robot software platform in C++20, where I design and verify the core and ported its core packages to ROS 2 Humble. I used foundation models to move fast on it. But "used AI" undersells what actually made it work. What made it work was the <strong>engineering system I built around the models</strong>. Here's how it fits together.</p>
 
         <h2><span class="h2-num">1.</span> The problem: speed without losing quality</h2>
-        <p>A safety-critical rewrite is exactly where naive AI use is dangerous. A model that confidently produces plausible-but-wrong motion code is worse than no model at all. So the goal wasn't "write code faster" — it was <em>ship a multi-year replatforming at a high cadence with no quality regressions</em>. That reframing drove every decision below.</p>
+        <p>A rewrite of robot motion code is exactly where naive AI use is dangerous. A model that confidently produces plausible-but-wrong motion code is worse than no model at all. So the goal wasn't "write code faster". It was <em>ship a platform rewrite at a steady cadence while keeping quality checks in place</em>. That reframing drove every decision below.</p>
 
         <h2><span class="h2-num">2.</span> The pipeline, not the prompt</h2>
-        <p>Instead of prompting ad hoc, I run a multi-agent development pipeline: an orchestrator coordinates specialized sub-agents (one for review, one for auditing, others for focused tasks), with workflow loops and context isolation per task. The unit of work isn't "a chat" — it's a structured task with defined inputs, a verification step, and a record of what happened.</p>
+        <p>Instead of prompting ad hoc, I run a multi-agent development pipeline: an orchestrator coordinates specialized sub-agents (one for review, one for auditing, others for focused tasks), with workflow loops and context isolation per task. The unit of work isn't "a chat". It's a structured task with defined inputs, a verification step, and a record of what happened.</p>
 
         <p class="lesson">The lesson I'd share: <strong>architect AI pipelines, not prompts.</strong> A repeatable pipeline is what turns a clever one-off into something a whole team could rely on.</p>
 
         <h2><span class="h2-num">3.</span> Automated gates that make AI safe to ship</h2>
-        <p>Every commit is auto-reviewed before it can merge. Merges are gated on two independent checks: an AI code review pass <strong>and</strong> runtime sanitizers (ASan/UBSan/TSan) in CI. Neither alone is enough; together they catch a large share of the memory, concurrency, and undefined-behavior bugs that a fast pace would otherwise let through.</p>
+        <p>Every commit is auto-reviewed before it can merge. Merges are gated on two independent checks: an AI code review pass <strong>and</strong> runtime sanitizers (ASan/UBSan/TSan) in CI. Neither alone is enough; together they catch memory, concurrency, and undefined-behavior bugs before merge.</p>
 
-        <p>This is the part that lets me actually trust the velocity. The gates don't care how the code was written — human or model — they only let through code that passes.</p>
+        <p>This is the part that lets me actually trust the velocity. The gates don't care how the code was written, human or model. They only let through code that passes.</p>
 
         <h2><span class="h2-num">4.</span> A platform, not a one-off workflow</h2>
         <p>The pieces above are reusable: custom skills, event hooks, command overrides, tool integrations, and cross-session memory. I treat my AI development setup as a small internal platform with its own standards, not a pile of personal shortcuts. That's the difference between "I'm good with AI" and "I built something repeatable that survives me."</p>
@@ -82,15 +82,15 @@
         <h2><span class="h2-num">5.</span> The judgment: knowing when <em>not</em> to trust the model</h2>
         <p>This is the senior signal, and it's the hardest to fake. Three habits:</p>
         <ul class="article-list">
-          <li><strong>Verify before claiming.</strong> Model output gets grounded against real-robot behavior before I accept a fix. On-robot localization failures, for example, are debugged against the actual machine — not against the model's confident story about them.</li>
+          <li><strong>Verify before claiming.</strong> Model output gets checked against tests, logs and, where a field test exists, real-robot behavior before I accept a fix, not taken on the model's confident story.</li>
           <li><strong>Deliberate model selection by task.</strong> Reasoning-heavy architecture work and high-fan-out mechanical tasks call for different models, chosen for reliability, not just cost.</li>
-          <li><strong>Govern my own usage.</strong> I ran a logged self-audit of my FM usage across multiple tools — model/cost tiering, and closing security-hygiene gaps. FMOps applied to my own stack, with receipts.</li>
+          <li><strong>Govern my own usage.</strong> I ran a logged self-audit of my FM usage across multiple tools: model and cost tiering, and closing security-hygiene gaps. FMOps applied to my own stack, with receipts.</li>
         </ul>
 
         <p class="lesson">Anyone can prompt. Judgment about where models fail is what separates a senior FM engineer from a power user.</p>
 
         <h2>What I'd tell another engineer</h2>
-        <p>You don't differentiate on "I use AI." Everyone does now. You differentiate on the <em>system</em> you build around it: the pipeline, the gates, the platform, and the judgment to know its limits. Build those, measure them honestly — including the rough edges — and you'll have something far more credible than "great with AI."</p>
+        <p>You don't differentiate on "I use AI." Everyone does now. You differentiate on the <em>system</em> you build around it: the pipeline, the gates, the platform, and the judgment to know its limits. Build those, measure them honestly, including the rough edges, and you'll have something far more credible than "great with AI."</p>
 
         <hr>
 
@@ -98,7 +98,7 @@
       </article>
 
       <nav class="article-nav" aria-label="More writing">
-        <a href="prism-loc-localization.html">Next: Inside prism_loc — one map→odom contract →</a>
+        <a href="prism-loc-localization.html">Next: Inside prism_loc, one map→odom contract →</a>
         <br>
         <a href="../index.html#writing">← Back to all writing</a>
       </nav>

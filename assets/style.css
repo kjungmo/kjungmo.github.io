@@ -1,6 +1,7 @@
 /* ==========================================================================
-   Jung Mo Kang — Portfolio
-   Static HTML + one stylesheet. Dark-only (OLED). 8pt spacing grid.
+   Jung Mo Kang, Portfolio
+   Static HTML + one stylesheet. Dark by default, light via prefers-color-scheme.
+   8pt spacing grid.
    ========================================================================== */
 
 :root {
@@ -16,6 +17,12 @@
   --accent-30: rgba(232, 163, 61, 0.30);   /* chip borders */
   --accent-40: rgba(232, 163, 61, 0.44);   /* card hover border */
   --on-accent: #241806;   /* near-black text on amber buttons */
+  --accent-fill: #E8A33D; /* button and badge fill (text accent may differ in light) */
+  --header-bg: rgba(15, 17, 22, 0.78);
+  --nav-bg: rgba(15, 17, 22, 0.96);
+  --tile: #ECE9E3;        /* neutral mount for white-canvas plots */
+  --wave-opacity: 0.6;
+  color-scheme: dark;
 
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: 'Hanken Grotesk', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
@@ -25,6 +32,34 @@
   --gutter: 24px;
   --radius: 14px;
   --section-y: 96px;
+}
+
+
+/* ----- Light theme ---------------------------------------------------------
+   Same warm axis as the dark theme. Text accent is a deeper amber so it keeps
+   4.5:1 on the paper background; button fill stays the bright amber. */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #FAF8F4;
+    --surface: #FFFFFF;
+    --surface-2: #F1EEE8;
+    --border: #CFC8BC;
+    --text: #1B1A17;
+    --text-2: #5A5347;
+    --accent: #8F5400;
+    --accent-hover: #6F4000;
+    --accent-dim: rgba(143, 84, 0, 0.09);
+    --accent-30: rgba(143, 84, 0, 0.30);
+    --accent-40: rgba(143, 84, 0, 0.46);
+    --on-accent: #241806;
+    --accent-fill: #E8A33D;
+    --header-bg: rgba(250, 248, 244, 0.86);
+    --nav-bg: rgba(250, 248, 244, 0.97);
+    --tile: #F4F1EA;
+    --wave-opacity: 0;
+    color-scheme: light;
+  }
+  .hero::before { opacity: 0.55; }
 }
 
 /* ----- Reset / base --------------------------------------------------------*/
@@ -78,7 +113,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   left: 8px;
   top: -48px;
   z-index: 1000;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   font-family: var(--mono);
   font-size: 13px;
@@ -99,7 +134,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .section { padding-block: var(--section-y); }
 
-/* Rhythm variation — a subtly recessed full-bleed band breaks the uniform
+/* Rhythm variation, a subtly recessed full-bleed band breaks the uniform
    background so sections read as distinct landmarks, not one stamped column. */
 .section--band {
   background: var(--surface);
@@ -180,10 +215,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .btn:hover { text-decoration: none; }
 
 .btn-primary {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
 }
-.btn-primary:hover { transform: translateY(-2px); background: var(--accent-hover); }
+.btn-primary:hover { transform: translateY(-2px); background: #F2B75C; }
 
 .btn-secondary {
   background: transparent;
@@ -204,7 +239,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   top: 0;
   z-index: 100;
   height: 64px;
-  background: rgba(15, 17, 22, 0.78);
+  background: var(--header-bg);
   backdrop-filter: saturate(160%) blur(12px);
   -webkit-backdrop-filter: saturate(160%) blur(12px);
   border-bottom: 1px solid var(--border);
@@ -262,7 +297,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-icon:hover { color: var(--text); background: var(--surface-2); text-decoration: none; }
 .nav-icon svg { width: 20px; height: 20px; }
 
-/* Hamburger toggle — hidden on desktop, the nav mechanism on mobile. */
+/* Hamburger toggle, hidden on desktop, the nav mechanism on mobile. */
 .nav-toggle {
   display: none;
   margin-left: auto;
@@ -282,12 +317,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-toggle[aria-expanded="true"] .icon-close { display: block; }
 
 @media (max-width: 767px) {
-  .nav-toggle { display: inline-flex; }
-  .primary-nav {
+  .js .nav-toggle { display: inline-flex; }
+  .primary-nav { display: none; }
+  .js .primary-nav {
+    display: block;
     position: fixed;
     left: 0; right: 0;
     top: 64px;
-    background: rgba(15, 17, 22, 0.96);
+    background: var(--nav-bg);
     backdrop-filter: saturate(160%) blur(12px);
     -webkit-backdrop-filter: saturate(160%) blur(12px);
     border-bottom: 1px solid var(--border);
@@ -297,7 +334,7 @@ ul { margin: 0; padding: 0; list-style: none; }
     visibility: hidden;
     transition: opacity 160ms ease-out, transform 160ms ease-out, visibility 160ms;
   }
-  .primary-nav.is-open {
+  .js .primary-nav.is-open {
     transform: translateY(0);
     opacity: 1;
     visibility: visible;
@@ -326,7 +363,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .hero::before {
-  /* dotted grid — neutral, not accent-tinted */
+  /* dotted grid, neutral, not accent-tinted */
   content: "";
   position: absolute;
   inset: 0;
@@ -351,7 +388,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .hero h1 {
-  /* Oversized editorial display — caps at 5.5rem on desktop (below the 6rem
+  /* Oversized editorial display, caps at 5.5rem on desktop (below the 6rem
      ceiling); letter-spacing held at -0.03em (looser than the -0.04em floor). */
   font-size: clamp(38px, 9vw, 5.5rem);
   line-height: 1.03;
@@ -405,7 +442,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-bottom: 20px;
 }
 
-/* Proof strip — project names visible before any scroll */
+/* Proof strip, project names visible before any scroll */
 .proof-strip {
   display: flex;
   flex-wrap: wrap;
@@ -535,7 +572,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius);
 }
 
-/* Field-work and how-i-work cards do not navigate — no hover lift/glow,
+/* Field-work and how-i-work cards do not navigate, no hover lift/glow,
    so motion-on-hover stays reserved for genuinely clickable cards. */
 .card-link .stretched:focus-visible {
   outline: 2px solid var(--accent);
@@ -551,7 +588,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .card-link:hover .card-name { color: var(--accent); }
 
-/* Case-study card — has its own explicit links, so no stretched-link. */
+/* Case-study card, has its own explicit links, so no stretched-link. */
 .card-study { border-color: var(--accent-30); }
 .card-badge {
   align-self: flex-start;
@@ -655,7 +692,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   opacity: 0.85;
 }
 
-/* How-I-Work — a principle spec-list, not a grid of identical cards.
+/* How-I-Work, a principle spec-list, not a grid of identical cards.
    Rows are separated by hairlines and read as an engineering datasheet. */
 .grid-how { gap: 0 44px; }
 .how-item {
@@ -786,7 +823,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   pointer-events: none;
   background: url("waves.svg") no-repeat center bottom;
   background-size: cover;
-  opacity: 0.6;
+  opacity: var(--wave-opacity);
 }
 .contact .container { position: relative; z-index: 1; }
 .contact h2 {
@@ -930,7 +967,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .article strong { color: var(--text); font-weight: 700; }
 
-/* Bolded-lesson callouts — full-bordered tinted panel, no side stripe. */
+/* Bolded-lesson callouts, full-bordered tinted panel, no side stripe. */
 .lesson {
   background: var(--accent-dim);
   border: 1px solid var(--accent-30);
@@ -997,7 +1034,7 @@ ul { margin: 0; padding: 0; list-style: none; }
    aspect-ratio box reserves space before the image decodes). Dark renders and
    UI shots fill the frame (cover). White-canvas research plots instead sit on
    a subtle light tile and are shown whole (contain) so axes and labels are not
-   cropped — the tile is a neutral mount, the plot itself is never recoloured. */
+   cropped, the tile is a neutral mount, the plot itself is never recoloured. */
 .card-figure {
   position: relative;
   order: -1;                 /* image leads the card, above badge/title */
@@ -1014,7 +1051,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   height: 100%;
   object-fit: cover;
 }
-.card-figure--tile { background: #ECE9E3; }
+.card-figure--tile { background: var(--tile); }
 .card-figure--tile img { object-fit: contain; padding: 8px; }
 
 /* A card figure that carries its own visible caption (the amr_stack demo is
@@ -1046,7 +1083,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: 12px;
 }
 .article figure.figure--tile img {
-  background: #ECE9E3;
+  background: var(--tile);
   padding: 12px;
 }
 .article figcaption {
@@ -1055,6 +1092,231 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--text-2);
   line-height: 1.6;
   margin-top: 10px;
+}
+
+
+/* ----- Hero v2: profile + resume button -------------------------------------*/
+.hero .lead { margin-bottom: 28px; }
+.btn-download svg { width: 18px; height: 18px; }
+.hero-meta {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text-2);
+  margin: -8px 0 24px;
+}
+
+/* ----- Experience timeline --------------------------------------------------
+   One vertical rule, one dot per period. Reads top to bottom, newest first.
+   Without JS and without CSS grid support it is still an ordered list. */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: var(--border);
+}
+.tl-item {
+  position: relative;
+  padding: 0 0 40px 36px;
+}
+.tl-item:last-child { padding-bottom: 0; }
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 2px solid var(--accent);
+}
+.tl-date {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.tl-title {
+  font-size: 24px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.tl-role {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 12px;
+}
+.tl-scope {
+  font-size: 16px;
+  color: var(--text-2);
+  line-height: 1.65;
+  max-width: 64ch;
+  margin-bottom: 14px;
+}
+.tl-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+.tl-links a {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 3px 9px;
+}
+.tl-links a { color: var(--accent); }
+.tl-links a::after { content: " \2192"; }
+.tl-links a:hover {
+  border-color: var(--accent-40);
+  color: var(--accent);
+  text-decoration: none;
+}
+.exp-actions { margin-top: 36px; }
+
+/* Field-work card period tag */
+.entry .entry-period {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text-2);
+  margin: -6px 0 -4px;
+}
+
+/* ----- Writing list ---------------------------------------------------------*/
+.post-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+.post-item { border-bottom: 1px solid var(--border); }
+.post-link {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  padding: 24px 4px;
+  color: var(--text);
+  transition: background-color 180ms ease-out;
+}
+.post-link:hover { text-decoration: none; background: var(--surface-2); }
+.post-link:hover .post-title { color: var(--accent); }
+.post-meta {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: var(--text-2);
+}
+.post-meta .post-kind { color: var(--accent); font-weight: 600; }
+.post-title {
+  font-family: var(--display);
+  font-size: 22px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.post-dek { font-size: 16px; color: var(--text-2); line-height: 1.6; max-width: 68ch; }
+@media (min-width: 768px) {
+  .post-link { grid-template-columns: 150px 1fr; gap: 4px 28px; padding: 28px 12px; }
+  .post-meta { grid-row: 1 / span 2; padding-top: 6px; }
+}
+
+/* ----- Article extras: tables and code ------------------------------------*/
+.article .table-wrap { overflow-x: auto; margin: 0 0 24px; -webkit-overflow-scrolling: touch; }
+.article table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.article caption {
+  caption-side: bottom;
+  text-align: left;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text-2);
+  padding-top: 10px;
+}
+.article th, .article td {
+  text-align: left;
+  padding: 10px 14px 10px 0;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+.article th {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--text-2);
+}
+.article td:first-child { font-weight: 600; white-space: nowrap; }
+.article pre {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+  overflow-x: auto;
+  margin: 0 0 24px;
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.article code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  background: var(--accent-dim);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+.article pre code { background: none; padding: 0; font-size: inherit; }
+.article ol.article-list { counter-reset: step; list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.article ol.article-list > li { counter-increment: step; position: relative; padding-left: 34px; font-size: 17px; line-height: 1.7; color: var(--text); }
+.article ol.article-list > li::before {
+  content: counter(step) ".";
+  position: absolute;
+  left: 0;
+  width: auto; height: auto;
+  background: none;
+  border-radius: 0;
+  top: 0;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.tldr {
+  background: var(--accent-dim);
+  border: 1px solid var(--accent-30);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin: 0 0 32px;
+}
+.article .tldr p { font-size: 16px; line-height: 1.65; margin: 0; }
+.tldr-label {
+  display: block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+@media (max-width: 767px) {
+  .tl-title { font-size: 21px; }
+  .tl-item { padding-left: 30px; padding-bottom: 32px; }
+  .article table { font-size: 14px; }
 }
 
 /* ----- Reduced motion ------------------------------------------------------*/

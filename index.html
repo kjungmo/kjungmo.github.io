@@ -279,10 +279,10 @@
             <p class="entry-role">Robot-side SDK, API and vendor coordination</p>
             <p class="entry-period">2024.10-2025.12</p>
             <ul class="bullets">
-              <li>Turned the control vendor's requirements into the robot-side interface and agreed it with the vendor: status period, arrival-to-idle transition, estimated arrival time, waypoints, and the resume policy after an emergency stop.</li>
-              <li>Took the Kotlin SDK over after an outsourced first version, continued it in 2025 (80 commits) and released v2.0 to v2.3.3: waypoint driving, alarm codes, docking and self-diagnosis reports, and video streaming. Wrote the robot-side API docs (v0.1 to v0.3).</li>
+              <li>Planned the control-integration Android SDK from 2024.10. An outside developer implemented v1; I wrote the SDK requirements documents (v0.1 to v0.3) and the robot API specification, and reviewed the deliveries through demo-app tests and code review.</li>
+              <li>Agreed the basic integration scope with the control vendor based on the existing robot API. After taking over the source in 2025.06, developed the SDK myself and released v2.0 to v2.3.3 with the features the vendor requested: coordinate and waypoint driving, estimated arrival time, resuming after an alarm reset, and no-go zones.</li>
               <li>In 2025.09 on site, found why robots did not move from arrival to idle: a legacy GUI module's wait setting was active together with the airport's wait setting. Turned that module off. Separately, negotiated a polling-period change with the vendor after arrivals fell between polls.</li>
-              <li>Wrote the outsourcing call, analyzed 7 of the 15 applicant teams and reviewed the delivered work. 39 days on site. Also defined the operational error-code scheme (subsystem and severity bands) and applied it to the airport module.</li>
+              <li>Stationed on site 2025.08-2025.10, with trips before and after (2024.12-2025.12). Also defined the operational error-code scheme (subsystem and severity bands) and applied it to the airport module.</li>
             </ul>
             <p class="entry-note">The fleet-control server was built by the vendor.</p>
             <div class="card-chips chips">
@@ -294,7 +294,7 @@
             <p class="entry-role">Robot-side control-system bridge and field exception fixes</p>
             <p class="entry-period">2022.11-2024.04</p>
             <ul class="bullets">
-              <li>Agreed manual/auto mode, cancel and pause, and completion-report rules with the customer before coding. Built the robot-side bridge between the customer's control system (XML) and ROS, and translated PLC return signals into control-system states.</li>
+              <li>Agreed manual/auto mode, cancel and pause, and completion-report rules with the customer before coding. Took over the robot-side bridge between the customer's control system (XML) and ROS (Python; first version by a colleague) and wrote its command and alarm rules, and translated PLC return signals into control-system states.</li>
               <li>Added connection-loss alarms for the control system and the bridge; the control-system alarm clears itself on reconnect.</li>
               <li>Fixed field exceptions: manual charge reporting, a charge-retry timing conflict, duplicate abort handling and tangled alarm clears. About 19 days on site at an overseas plant in 2023.06, plus remote support, tracing with field logs and gdb.</li>
             </ul>

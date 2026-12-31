@@ -4,515 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jung Mo Kang | Robotics Software Engineer</title>
-  <meta name="description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
+  <meta name="description" content="Robotics software engineer. I have worked on the link between factory robots and their control system, fixed a timing gap that hid an airport guide robot's arrivals from the control server, and worked on navigation for serving and delivery robots.">
   <link rel="canonical" href="https://kjungmo.github.io/">
-
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kjungmo.github.io/">
-  <meta property="og:title" content="Jung Mo Kang | Robotics Software Engineer">
-  <meta property="og:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
+  <meta property="og:title" content="Jung Mo Kang | I make robots fit the places they work.">
+  <meta property="og:description" content="Robotics software engineer. I have worked on the link between factory robots and their control system, fixed a timing gap that hid an airport guide robot's arrivals from the control server, and worked on navigation for serving and delivery robots.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Jung Mo Kang | Robotics Software Engineer">
-  <meta name="twitter:description" content="Robotics software engineer building autonomous mobile robots and the AI-native engineering system that ships them safely. ROS 2, C++20, navigation and localization; four 2026 preprints and five open-source robotics projects.">
-
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="assets/style.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container">
-      <a class="logo" href="#top" aria-label="Home">jk//</a>
-      <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
-        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
-        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
-      </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
-        <ul class="nav-list">
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#open-source">Open Source</a></li>
-          <li><a href="#field-work">Selected Work</a></li>
-          <li><a href="#writing">Writing</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li>
-            <a class="nav-icon" href="https://github.com/kjungmo" aria-label="GitHub profile">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="rf" viewBox="0 0 480 352" overflow="visible"><g><path d="M224 252h76v47h-76z" fill="#1d3fe0"/><path d="M256 252v18h12v-18" fill="none" stroke="#fff" stroke-width="3"/><rect x="206" y="302" width="112" height="34" rx="7" fill="#1d3fe0"/><path d="M206 320h112" stroke="#fff" stroke-width="3"/><circle cx="230" cy="338" r="12" fill="#1d3fe0" stroke="#fff" stroke-width="3"/><circle cx="294" cy="338" r="12" fill="#1d3fe0" stroke="#fff" stroke-width="3"/></g></symbol><symbol id="ra" viewBox="0 0 480 352" overflow="visible"><g><path d="M292 342l8-82h44l8 82z" fill="#1d3fe0"/><path d="M294 320h56" stroke="#fff" stroke-width="3"/><rect x="290" y="184" width="64" height="73" rx="9" fill="#1d3fe0"/><path d="M322 238v-32m-13 12 13-13 13 13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="304" cy="341" r="9" fill="#1d3fe0" stroke="#fff" stroke-width="3"/><circle cx="340" cy="341" r="9" fill="#1d3fe0" stroke="#fff" stroke-width="3"/></g></symbol><symbol id="rd" viewBox="0 0 480 352" overflow="visible"><g><rect x="210" y="230" width="24" height="16" rx="4" fill="#1d3fe0"/><rect x="172" y="244" width="100" height="80" rx="12" fill="#1d3fe0"/><path d="M172 270h100M172 302h100" stroke="#fff" stroke-width="3"/><rect x="242" y="280" width="18" height="11" rx="3" fill="#fff"/><circle cx="194" cy="334" r="16" fill="#1d3fe0" stroke="#fff" stroke-width="3"/><circle cx="250" cy="334" r="16" fill="#1d3fe0" stroke="#fff" stroke-width="3"/></g></symbol></svg>
+  <header class="top in">
+    <a class="name" href="#main"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M0 0h40v40H0z" fill="#111416"/><path d="M8 40V15q0-4 4-4h3V9q0-3 3-3h4q3 0 3 3v2h3q4 0 4 4v25z" fill="#fff"/><path d="M12 17q0-3 3-3h10q3 0 3 3v16H12z" fill="#1d3fe0"/><path d="M12 22h16" stroke="#fff" stroke-width="1.5"/><circle cx="15.5" cy="35" r="4.2" fill="#1d3fe0" stroke="#fff" stroke-width="1.3"/><circle cx="24.5" cy="35" r="4.2" fill="#1d3fe0" stroke="#fff" stroke-width="1.3"/></svg>Jung Mo Kang</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav>
   </header>
-
   <main id="main">
-    <span id="top"></span>
-
-    <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-h1">
-      <div class="container">
-        <p class="hero-eyebrow reveal">ROS 2 · C++20 · NAVIGATION · AI&#8209;NATIVE DEV SYSTEMS</p>
-        <h1 id="hero-h1" class="reveal">Jung Mo Kang</h1>
-        <p class="role reveal">Robotics Software Engineer</p>
-        <p class="lead reveal">I build software for autonomous mobile robots, from the C++ core to the customer's control system, and take it to the field. I also build the engineering system around AI coding tools that keeps that work safe to ship.</p>
-        <div class="hero-ctas reveal">
-          <a class="btn btn-primary btn-download" href="assets/Jung-Mo-Kang-Resume.pdf" download>
-            Download résumé (PDF)
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><polyline points="7 11 12 16 17 11"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
-          </a>
-          <a class="btn btn-secondary" href="#open-source">
-            View my open source
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-        <p class="hero-meta reveal">Résumé: 2 pages, English.</p>
-        <div class="hero-links reveal">
-          <a href="https://github.com/kjungmo">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://www.linkedin.com/in/mrkangjmo/">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
-            <span>LinkedIn</span>
-          </a>
-          <a class="hero-email" href="mailto:kangjmo91@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span>Email</span>
-          </a>
+    <section class="hero">
+      <div class="in say">
+        <h1>I make robots fit the places they work.</h1>
+        <div>
+          <p>Robotics software engineer. I have worked on the link between factory robots and their control system, fixed a timing gap that hid an airport guide robot's arrivals from the control server, and worked on navigation for serving and delivery robots.</p>
+          <p>At work I have used C++, Python, Kotlin, ROS 1 and ROS 2.</p>
+          <p class="act"><a class="btn" href="#work">See the work</a><a href="assets/Jung-Mo-Kang-Resume.pdf">Résumé (PDF)</a></p>
         </div>
       </div>
+      <svg viewBox="0 0 1440 350" class="wide" role="img" aria-label="Line drawing of a factory, an airport hall and an apartment entrance side by side, with one blue robot working in each."><g><g class="ln"><g fill="none"><path d="M76 350V160M176 350V160M76 206H176M76 260H176M76 160H176"/></g><path d="M84 178h30v25H84zM120 170h44v33h-44z"/><path d="M88 230h40v27H88z"/><path d="M134 236h30v21h-30z"/><path d="M84 300h52v50H84z"/><path d="M106 300h8v18h-8z"/><path d="M352 190h100v160H352z"/><path d="M352 190h100v26H352z"/><circle cx="370" cy="203" r="5"/><circle cx="386" cy="203" r="5"/><path d="M366 234h72v44h-72z"/><path d="M322 288h44v12h-44z"/><path d="M330 300h8v50h-8z"/><path class="route" d="M402 190V136H262V228" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/><path class="route" d="M252 226l10 12 10-12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="bot"><use href="#rf" width="480" height="352"/></g></g><g transform="translate(480 0)"><g class="ln"><path d="M36 290V150Q140 100 250 98V290Z"/><path d="M46 280V158Q140 112 240 109V280Z"/><path d="M46 262H240V280H46Z"/><path d="M70 226h118q22 0 30 12-8 12-30 12H84Z"/><path d="M66 188h20l22 40H74Z"/><path d="M128 240h36l-28 24h-14Z"/><g><circle cx="112" cy="236" r="3"/><circle cx="126" cy="236" r="3"/><circle cx="154" cy="236" r="3"/><path d="M194 230h12l5 6h-17z"/></g><path d="M140 106V290"/><path d="M322 66V110M418 82V110"/><rect x="296" y="108" width="148" height="42" rx="3"/><path d="M314 129h26m-10-10 11 10-11 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text class="sg" x="356" y="137" font-size="23">Gates</text><g><path d="M54 312h132v12H54z"/><path d="M58 286h36v26H58zM102 286h36v26h-36zM146 286h36v26h-36z"/><path d="M66 324h7v26h-7zM168 324h7v26h-7z"/></g></g><g class="bot"><use href="#ra" width="480" height="352"/></g><g class="ln"><g><circle cx="404" cy="212" r="15"/><path d="M389 209q2-19 19-17 13 3 11 17-14-5-30 0z"/><path d="M386 232q18-9 36 0l5 58h-46z"/><path d="M386 290h15l-1 60h-13zM408 290h15l3 60h-13z"/><path d="M388 238l-24 24" stroke-linecap="round"/><path d="M421 240l18 44" stroke-linecap="round"/><path d="M440 286v18"/><rect x="428" y="302" width="34" height="44" rx="4"/></g></g></g><g transform="translate(990 0)"><g class="ln"><path d="M96 176h252v174H96z"/><path d="M106 192h232v158H106z"/><path d="M106 192h232v14H106z"/><rect x="214" y="195" width="16" height="7" rx="3"/></g><g class="bot"><use href="#rd" width="480" height="352"/></g><g class="ln"><path d="M106 206h52v144h-52zM286 206h52v144h-52z"/><path d="M108 208h48v140h-48zM288 208h48v140h-48z" fill="none"/><rect x="362" y="238" width="26" height="42" rx="3"/><circle cx="375" cy="250" r="4"/><g><circle cx="369" cy="263" r="2"/><circle cx="375" cy="263" r="2"/><circle cx="381" cy="263" r="2"/><circle cx="369" cy="270" r="2"/><circle cx="375" cy="270" r="2"/><circle cx="381" cy="270" r="2"/></g></g></g><path fill-rule="evenodd" d="M36 350V84L136 34V84L236 34V84L336 34V84L436 34V84H494Q720 -4 960 84V40H1420V350H1404V160H976V350H960V104Q720 18 494 104V350H478V100H52V350ZM976 56V144H1404V56Z"/><g class="ln"><path d="M1020 74h70v56h-70zM1155 74h70v56h-70zM1290 74h70v56h-70z"/></g></svg>
+      <ul class="places"><li><a href="#factory"><svg viewBox="34 32 462 318" class="one" role="img" aria-label="Line drawing of a factory. A low blue robot carries a box to a machine."><g class="ln"><g fill="none"><path d="M76 350V160M176 350V160M76 206H176M76 260H176M76 160H176"/></g><path d="M84 178h30v25H84zM120 170h44v33h-44z"/><path d="M88 230h40v27H88z"/><path d="M134 236h30v21h-30z"/><path d="M84 300h52v50H84z"/><path d="M106 300h8v18h-8z"/><path d="M352 190h100v160H352z"/><path d="M352 190h100v26H352z"/><circle cx="370" cy="203" r="5"/><circle cx="386" cy="203" r="5"/><path d="M366 234h72v44h-72z"/><path d="M322 288h44v12h-44z"/><path d="M330 300h8v50h-8z"/><path class="route" d="M402 190V136H262V228" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/><path class="route" d="M252 226l10 12 10-12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="bot"><use href="#rf" width="480" height="352"/></g><path d="M36 350V84L136 34V84L236 34V84L336 34V84L436 34V84H494V350H478V100H52V350Z"/></svg><p><strong>Factory<svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4 10l6 6 6-6"/></svg></strong>Turning control-system orders into PLC commands, and reporting back.</p></a></li><li><a href="#airport"><svg viewBox="-2 32 484 318" class="one" role="img" aria-label="Line drawing of an airport hall. An upright blue robot stands beside a traveller."><g class="ln"><path d="M36 290V150Q140 100 250 98V290Z"/><path d="M46 280V158Q140 112 240 109V280Z"/><path d="M46 262H240V280H46Z"/><path d="M70 226h118q22 0 30 12-8 12-30 12H84Z"/><path d="M66 188h20l22 40H74Z"/><path d="M128 240h36l-28 24h-14Z"/><g><circle cx="112" cy="236" r="3"/><circle cx="126" cy="236" r="3"/><circle cx="154" cy="236" r="3"/><path d="M194 230h12l5 6h-17z"/></g><path d="M140 106V290"/><path d="M322 66V110M418 82V110"/><rect x="296" y="108" width="148" height="42" rx="3"/><path d="M314 129h26m-10-10 11 10-11 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text class="sg" x="356" y="137" font-size="23">Gates</text><g><path d="M54 312h132v12H54z"/><path d="M58 286h36v26H58zM102 286h36v26h-36zM146 286h36v26h-36z"/><path d="M66 324h7v26h-7zM168 324h7v26h-7z"/></g></g><g class="bot"><use href="#ra" width="480" height="352"/></g><g class="ln"><g><circle cx="404" cy="212" r="15"/><path d="M389 209q2-19 19-17 13 3 11 17-14-5-30 0z"/><path d="M386 232q18-9 36 0l5 58h-46z"/><path d="M386 290h15l-1 60h-13zM408 290h15l3 60h-13z"/><path d="M388 238l-24 24" stroke-linecap="round"/><path d="M421 240l18 44" stroke-linecap="round"/><path d="M440 286v18"/><rect x="428" y="302" width="34" height="44" rx="4"/></g></g><path d="M0 350V84Q240 -4 480 84V350H464V103Q240 20 16 103V350Z"/></svg><p><strong>Airport<svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4 10l6 6 6-6"/></svg></strong>Making sure the server sees a guide robot's arrival.</p></a></li><li><a href="#front-door"><svg viewBox="-32 32 464 318" class="one" role="img" aria-label="Line drawing of an apartment entrance. A blue delivery robot stands in the automatic door."><g class="ln"><path d="M96 176h252v174H96z"/><path d="M106 192h232v158H106z"/><path d="M106 192h232v14H106z"/><rect x="214" y="195" width="16" height="7" rx="3"/></g><g class="bot"><use href="#rd" width="480" height="352"/></g><g class="ln"><path d="M106 206h52v144h-52zM286 206h52v144h-52z"/><path d="M108 208h48v140h-48zM288 208h48v140h-48z" fill="none"/><rect x="362" y="238" width="26" height="42" rx="3"/><circle cx="375" cy="250" r="4"/><g><circle cx="369" cy="263" r="2"/><circle cx="375" cy="263" r="2"/><circle cx="381" cy="263" r="2"/><circle cx="369" cy="270" r="2"/><circle cx="375" cy="270" r="2"/><circle cx="381" cy="270" r="2"/></g></g><path fill-rule="evenodd" d="M-30 350V40H430V350H414V160H-14V350ZM-14 56V144H414V56Z"/><g class="ln"><path d="M30 74h70v56H30zM165 74h70v56h-70zM300 74h70v56h-70z"/></g></svg><p><strong>Front door<svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M4 10l6 6 6-6"/></svg></strong>Finding out why a delivery robot stops at automatic doors.</p></a></li></ul>
     </section>
 
-    <!-- Stats -->
-    <section class="stats" aria-label="At a glance">
-      <div class="container">
-        <div class="stat">
-          <div class="num">5+ yrs</div>
-          <div class="label">of engineering, mostly robot software</div>
+    <section id="work">
+      <h2 class="in"><span>What went wrong in each place, and what I changed</span></h2><p class="in how">The small diagrams explain the idea and are not to scale.</p>
+      <article class="case" id="factory">
+        <div class="wall"><div class="in"><div><h3>The robot reported docking at points it was only passing through.</h3><p class="result">I fixed the check the day after it was pointed out. In the arrival log I read afterwards, docking was reported only at the docking ports.</p><p>Factory, 2022 to 2024</p></div><svg viewBox="182 234 160 116" class="door" style="--k:0.611" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="30" stroke-linejoin="round"><path d="M224 252h76v50h18v34h-10v14H214v-14h-8v-34h18z"/><path d="M206 302h112v78H206z"/></g><g><use href="#rf" width="480" height="352"/></g></svg></div></div>
+        <div class="in body">
+          <div class="lead"><p>The factory's control system was told that docking had started when it had not. The robot checked that it had arrived, but not whether the place was a docking port.</p></div>
+          <figure><svg viewBox="0 0 456 264" role="img" aria-label="Before, the robot reported docking at every point it reached. After, it reported docking only at the port."><text x="4" y="18" text-anchor="start" class="b">Before</text><path class="l" d="M10 92H396"/><circle class="o" cx="60" cy="92" r="8"/><path class="bl" d="M17 36h86v32H68l-8 10-8-10H17z"/><text x="60" y="58.5" text-anchor="middle" class="w">docking</text><circle class="o" cx="168" cy="92" r="8"/><path class="bl" d="M125 36h86v32H176l-8 10-8-10H125z"/><text x="168" y="58.5" text-anchor="middle" class="w">docking</text><circle class="o" cx="276" cy="92" r="8"/><path class="bl" d="M233 36h86v32H284l-8 10-8-10H233z"/><text x="276" y="58.5" text-anchor="middle" class="w">docking</text><path d="M376 78h56v28h-56z"/><text x="404" y="99" text-anchor="middle" class="w">port</text><path class="bl" d="M361 36h86v32H412l-8 10-8-10H361z"/><text x="404" y="58.5" text-anchor="middle" class="w">docking</text><text x="4" y="152" text-anchor="start" class="b">After</text><path class="l" d="M10 226H396"/><circle class="o" cx="60" cy="226" r="8"/><circle class="o" cx="168" cy="226" r="8"/><circle class="o" cx="276" cy="226" r="8"/><text x="168" y="258" text-anchor="middle">only passing through</text><path d="M376 212h56v28h-56z"/><text x="404" y="233" text-anchor="middle" class="w">port</text><path class="bl" d="M361 170h86v32H412l-8 10-8-10H361z"/><text x="404" y="192.5" text-anchor="middle" class="w">docking</text></svg></figure>
+          <dl class="rows"><div><dt>Robot side, between the control system and the PLC</dt><dd>My part was the robot side of the link: turning load, unload and charge orders into PLC commands, and PLC signals into results for the control system. The control system was the customer's, and partners handled the PLC and hardware.</dd></div><div><dt>Split the connection alarm in two</dt><dd>I also split the connection-loss alarm in two, so people could tell which side had dropped. Only the control-system alarm was tested, on one factory robot, and it came up as intended. In automatic mode it clears itself when the connection returns. I checked that on a robot in the office, not in the factory.</dd></div><div><dt>Installed software on the first robots</dt><dd>I installed the operating system and robot software on the first batch of robots, travelled to the overseas factory, and later fixed problems from logs sent back from the site.</dd></div></dl>
         </div>
-        <div class="stat">
-          <div class="num">4</div>
-          <div class="label">preprints posted in 2026, not yet peer-reviewed</div>
+      </article>
+      <article class="case" id="airport">
+        <div class="wall"><div class="in"><div><h3>The robot had arrived, but the control server sometimes missed it.</h3><p class="result">I extended the time the robot stays in the arrived state. When I checked afterwards, arrivals no longer went missing.</p><p>Airport, 2024 to 2025</p></div><svg viewBox="242 166 160 184" class="door" style="--k:0.968" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="30" stroke-linejoin="round"><path d="M290 184h64v76h-9l8 80v10h-62v-10l8-80h-9z"/><path d="M291 340h62v40h-62z"/></g><g><use href="#ra" width="480" height="352"/></g></svg></div></div>
+        <div class="in body">
+          <div class="lead"><p>The robot held its "arrived" state for less time than the server waited between status checks, so some arrivals fell in the gap. I agreed on the new hold time with the control-system vendor and changed it on the robot side.</p></div>
+          <figure><svg viewBox="0 0 456 388" role="img" aria-label="Before, the robot's arrival was so short that it fell between two server checks, which saw driving and then waiting. After, the arrival lasts longer and the second check sees it."><text x="4" y="18" text-anchor="start" class="b">Before</text><path class="o" d="M4 54h196v40H4z"/><path class="bl" d="M200 54H256v40H200z"/><path class="o" d="M256 54H452v40H256z"/><text x="102" y="80" text-anchor="middle">driving</text><text x="354.0" y="80" text-anchor="middle">waiting</text><text x="228.0" y="44" text-anchor="middle" class="bt">arrived</text><path class="d" d="M150 100v34"/><path d="M143 130h14l-7 11z"/><path class="o" d="M94 144h112v36H94z"/><text x="150" y="168" text-anchor="middle">driving</text><path class="d" d="M326 100v34"/><path d="M319 130h14l-7 11z"/><path class="o" d="M270 144h112v36H270z"/><text x="326" y="168" text-anchor="middle">waiting</text><text x="4" y="159" text-anchor="start" class="b">Server</text><text x="4" y="180" text-anchor="start" class="b">checks</text><text x="4" y="222" text-anchor="start" class="b">After</text><path class="o" d="M4 258h196v40H4z"/><path class="bl" d="M200 258H368v40H200z"/><path class="o" d="M368 258H452v40H368z"/><text x="102" y="284" text-anchor="middle">driving</text><text x="410.0" y="284" text-anchor="middle">waiting</text><text x="284.0" y="248" text-anchor="middle" class="bt">arrived</text><path class="d" d="M150 304v34"/><path d="M143 334h14l-7 11z"/><path class="o" d="M94 348h112v36H94z"/><text x="150" y="372" text-anchor="middle">driving</text><path class="d" d="M326 304v34"/><path d="M319 334h14l-7 11z"/><path class="bl" d="M270 348h112v36H270z"/><text x="326" y="372" text-anchor="middle" class="w">arrived</text><text x="4" y="363" text-anchor="start" class="b">Server</text><text x="4" y="384" text-anchor="start" class="b">checks</text></svg></figure>
+          <dl class="rows"><div><dt>Took over the Android SDK</dt><dd>I also took over the Android SDK that lets the vendor's system talk to the robot. An outside company built v1 and its WebSocket core. I wrote the requirements, reviewed what they delivered, then developed it myself from v1.2 and released v2.0 to v2.3.3.</dd></div><div><dt>Designed the error code scheme</dt><dd>I designed a four-digit error code for the robot. The first two digits say where the problem is, and the last two say how serious it is.</dd></div><div><dt>On site</dt><dd>I worked on site from August to October 2025, with trips before and after.</dd></div></dl>
         </div>
-        <div class="stat">
-          <div class="num">5</div>
-          <div class="label">open-source robotics projects, all public</div>
+      </article>
+      <article class="case" id="front-door">
+        <div class="wall"><div class="in"><div><h3>The robot kept stopping at an automatic door.</h3><p class="result">In field tests on different days, the robot typically spent less time stopped on its own at a shared entrance door, though some stops were still long. Over the whole drive it stopped more often per minute. A new obstacle map went in during the same period.</p><p>Front door, 2026</p></div><svg viewBox="142 214 160 136" class="door" style="--k:0.716" aria-hidden="true"><g fill="#fff" stroke="#fff" stroke-width="30" stroke-linejoin="round"><path d="M172 244h38v-12h24v12h38v90h-6v16h-88v-16h-6z"/><path d="M172 260h100v120H172z"/></g><g><use href="#rd" width="480" height="352"/></g></svg></div></div>
+        <div class="in body">
+          <div class="lead"><p>A delivery robot stopped at apartment entrance doors, and a person had to drive it out by remote control.</p><p>I went through field recordings to separate the causes. The obstacle map showed a narrower opening than the real doorway, and the planner could not free itself once the door frame blocked its turn.</p></div>
+          <figure><svg viewBox="0 0 456 252" role="img" aria-label="Seen from above. The real doorway is wider than the robot. On the robot's map, extra blocked cells make the doorway narrower. It is still wider than the robot, but leaves little room to turn."><text x="4" y="24" text-anchor="start" class="b">The real doorway</text><path d="M4 78h44v36h-44zM160 78h44v36h-44z"/><path class="r" d="M48 58H160M48 50v16M160 50v16"/><rect class="bl" x="68" y="134" width="72" height="78" rx="12"/><path class="wl" d="M104 192v-36m-13 13 13-13 13 13"/><text x="252" y="24" text-anchor="start" class="b">On the robot's map</text><path d="M252 78h44v36h-44zM408 78h44v36h-44z"/><path class="c" d="M296 78h12v12h-12z"/><path class="c" d="M296 90h12v12h-12z"/><path class="c" d="M296 102h12v12h-12z"/><path class="c" d="M396 78h12v12h-12z"/><path class="c" d="M396 90h12v12h-12z"/><path class="c" d="M396 102h12v12h-12z"/><path class="r" d="M308 58H396M308 50v16M396 50v16"/><rect class="bl" x="316" y="134" width="72" height="78" rx="12"/><path class="wl" d="M352 192v-36m-13 13 13-13 13 13"/><path class="c" d="M256 228h16v16h-16z"/><text x="280" y="243" text-anchor="start">marked as blocked</text></svg></figure>
+          <dl class="rows"><div><dt>Doorway navigation</dt><dd>I changed how the planner decides to go through a door, and put its recovery moves in one place so it tries them in order.</dd></div><div><dt>What the tests showed</dt><dd>The new obstacle map was a colleague's work, and I cannot separate its effect from my change. The stops per minute are compared with an earlier test on a different route. Among the added stops with a recorded cause, most were turns blocked near door frames, and that is still open.</dd></div><div><dt>Redesigned planner</dt><dd>I also redesigned the planner so that one path search picks the way, instead of four separate rules that blocked each other at door frames.</dd><dd>In an early December field test, the new planner was slower and stood still longer than the old one. After more fixes it completed real deliveries while a person followed with a remote control and stopped it many times, mostly near people.</dd></div><div><dt>Where it stands</dt><dd>The robot is back on the original version. In the redesigned planner, slowing down near people and swaying on straight stretches are still open.</dd></div></dl>
         </div>
-      </div>
+      </article>
     </section>
 
-    <!-- Experience -->
-    <section class="section" id="experience" aria-labelledby="exp-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="exp-title">Experience</h2>
-          <p class="section-intro">Employer and client names are left out here and can be shared in conversation. Two stretches of work, newest first; project details are under Selected Work.</p>
-        </div>
+    <section class="in pad end" id="experience"><h2>Experience</h2><dl class="rows"><div><dt>April 2026 to now</dt><dd><b>Senior Researcher, robotics company.</b> Delivery robots and the software platform under them.</dd></div><div><dt>December 2020 to December 2025</dt><dd><b>Researcher, then Senior Researcher, robotics company.</b> Factory, airport and serving robots, and a 3D vision sensor.</dd><dd>For serving robots, I wrote obstacle slow-down and stop control that ran on several robots preparing for an exhibition, and worked on a tool for checking newly assembled robots.</dd><dd>For the 3D vision sensor, I added language support, logging and license keys (built on an existing encryption library) to a Windows inspection program in C#.</dd></div><div><dt>Education</dt><dd>I studied German and business at university.</dd></div></dl><p class="note">Employer and client names are left out here. I can share my employers' names when we talk.</p></section>
 
-        <ol class="timeline">
-          <li class="tl-item reveal">
-            <p class="tl-date">2026.04-present</p>
-            <h3 class="tl-title">Robotics company: delivery robots</h3>
-            <p class="tl-role">Senior Researcher</p>
-            <p class="tl-scope">Delivery-robot platform: a next-generation C++20 robot software platform with ROS 2 at the boundary, applied to indoor-outdoor delivery robots. I design and verify the core, ported its packages and the robot drivers to ROS 2 Humble, set up Debian-package deployment with Jetson golden images, and built a tool that turns architectural drawings into robot maps.</p>
-            <div class="tl-links">
-              <a href="#fw-platform">C++20 core and ROS 2</a>
-              <a href="#fw-cad">CAD drawings to robot maps</a>
-            </div>
-          </li>
-          <li class="tl-item reveal">
-            <p class="tl-date">2020.12-2025.12</p>
-            <h3 class="tl-title">Robotics company: service, logistics and airport robots</h3>
-            <p class="tl-role">Researcher to Senior Researcher</p>
-            <p class="tl-scope">Robot software, control-system integration and field work for factory logistics AMRs, serving robots and airport guide robots, plus Windows tools for a 3D vision sensor in the first year. I worked where the robot meets the systems around it: a customer's control system (ACS), an external control server, PLC signals and operator apps.</p>
-            <div class="tl-links">
-              <a href="#fw-airport">Airport guide robot</a>
-              <a href="#fw-factory">Factory logistics AMR</a>
-              <a href="#fw-serving">Serving robots</a>
-              <a href="#fw-vision">3D vision sensor tools</a>
-            </div>
-          </li>
-        </ol>
+    <section class="dark" id="platform"><div class="in"><h2>Robot platform work</h2><dl class="rows"><div><dt>A C++20 core kept separate from ROS</dt><dd>I moved logging, settings and messaging to a new C++20 core and left the driving code as it was. On one real robot, driving, arrival and docking kept working through repeated runs.</dd></div><div><dt>Shared-memory IPC</dt><dd>I compared the options on a Jetson under the same conditions and chose iceoryx2, which uses shared memory. It has not been driven in the field yet.</dd></div><div><dt>Moving to ROS 2 Humble</dt><dd>I ported the core packages to ROS 2 Humble, and moved the ROS 1 driving code far enough to run repeated drives on one real robot. It has not been used at a customer site yet.</dd></div><div><dt>Offline install images</dt><dd>I copied one robot's software installation to another robot, with no internet needed. Before rolling it out I found that copies also shared values that must differ on each robot, so each copy now makes its own at first boot. I have done this for one robot so far.</dd></div><div><dt>Reproducible builds</dt><dd>The same source kept producing different files. I traced it to the order in which a code generator wrote its output, fixed that order, and made the reproducibility check required for releases again.</dd></div><div><dt>Maps from building drawings</dt><dd>I built tools that turn architectural drawings into robot maps for one site. Setup and floor checks are still done by hand, and the maps have not been used on a real robot or in the control program yet.</dd></div></dl></div></section>
 
-        <p class="exp-actions reveal">
-          <a class="btn btn-secondary btn-download" href="assets/Jung-Mo-Kang-Resume.pdf" download>
-            Download résumé (PDF)
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><polyline points="7 11 12 16 17 11"/><line x1="5" y1="20" x2="19" y2="20"/></svg>
-          </a>
-        </p>
-      </div>
-    </section>
+    <section class="in pad" id="skills"><h2>Technical skills</h2><dl class="rows"><div><dt>Robot platform</dt><dd>C++17 and C++20, ROS 1 and ROS 2 (Noetic, Humble, Jazzy), shared-memory IPC, CMake</dd></div><div><dt>Driving and maps</dt><dd>Local planner, obstacle slow-down and stop, occupancy maps, matching drawings with SLAM and LiDAR data</dd></div><div><dt>Supervisory control-system integration</dt><dd>XML messages, Android SDK over WebSocket and rosbridge, PLC signals, command and status interfaces</dd></div><div><dt>Deployment</dt><dd>Debian packages, release CI, Ubuntu and Jetson install images, error codes</dd></div><div><dt>Debugging</dt><dd>gdb, rosbag replay, kernel and storage logs, sanitizers, long-run tests, simulation</dd></div><div><dt>Languages</dt><dd>C++, Python, Kotlin, C#, JavaScript</dd></div><div><dt>Personal projects only</dt><dd>Nav2, LiDAR localization (MCL, NDT)</dd></div></dl></section>
 
-    <!-- Open Source -->
-    <section class="section" id="open-source" aria-labelledby="os-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="os-title">Robotics tools, built end-to-end</h2>
-          <p class="section-intro">Robotics tools I design and evaluate end-to-end: estimator cores kept middleware-free, ROS 2 at the edges, every claim backed by tests and committed evaluation artifacts. Implementation leans on AI coding tools; problem setting, architecture, experiment design, and result review are mine. Four of the five shipped as 2026 preprints (pre-peer-review), validated in simulation and on public datasets, not yet on a real vehicle.</p>
-        </div>
+    <section class="blue"><div class="in"><h2>The best part is when it all works together, out in the field.</h2><div><p>A workaround can meet today's requirement. I keep it on the list and keep working until the real goal is met.</p><p>At my current job I use AI coding tools for implementation. Design, interfaces, test conditions, code review and verification are mine.</p></div></div></section>
 
-        <div class="grid grid-os">
-          <article class="card card-study reveal">
-            <div class="card-figure card-figure--tile">
-              <img src="assets/img/prism-eval.png" width="880" height="656" loading="lazy" decoding="async" alt="Evaluation plot from prism_loc: localization position error and yaw error over time across three random seeds.">
-            </div>
-            <div class="card-badge">Case study</div>
-            <h3 class="card-name">prism_loc</h3>
-            <p class="card-desc">Pluggable LiDAR localization for ROS 2: 2D MCL, 3D NDT-MCL, and LiDAR+IMU+RTK-GNSS ESKF fusion over middleware-free C++17 estimator cores, one map→odom contract.</p>
-            <div class="card-chips chips">
-              <span class="chip">ROS 2</span><span class="chip">C++17</span><span class="chip">MCL</span><span class="chip">ESKF</span>
-            </div>
-            <div class="card-actions">
-              <a class="card-action-primary" href="writing/prism-loc-localization.html">Read the case study →</a>
-              <a class="card-action-secondary" href="https://github.com/kjungmo/prism_loc">GitHub</a>
-            </div>
-            <p class="card-preprint"><a href="https://doi.org/10.20944/preprints202610.0391.v2" aria-label="prism_loc preprint, 2026, DOI">Preprint 2026 · DOI</a></p>
-          </article>
+    <section class="in pad" id="research"><h2>Personal research, separate from my job</h2><p class="intro">The code and all four papers are public. The papers are preprints and have not been peer reviewed. Nothing here has been tested on a real robot. I used AI coding tools for implementation; the problems, design, experiment conditions and review of results are mine.</p><ul class="res"><li><svg viewBox="0 0 180 110" aria-hidden="true"><path d="M66 14h54v60H66V64h44V24H66z"/><path class="dd" d="M12 36h90"/><path class="p" d="M12 44h78q0 14-20 14-24 0-24 18 0 16 24 16h44q30 0 38-30"/><path class="bl" d="M154 28l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/></svg><div><h3>SE-MPPI</h3><p>Gets a robot out of dead ends that trap Nav2's MPPI controller. In Gazebo it reached the goal in 5 of 6 runs in each of two dead ends and 4 of 6 in a third, where standard MPPI reached none. Recovery behaviors were off, and the third result is not statistically significant.</p><p class="links"><a href="https://doi.org/10.20944/preprints202611.0375.v2" aria-label="SE-MPPI paper">Paper</a><a href="https://github.com/kjungmo/se-mppi-nav2" aria-label="SE-MPPI code">Code</a></p></div></li><li><svg viewBox="0 0 180 110" aria-hidden="true"><path class="p2" d="M50 18h28l22 32M50 50h50M50 82h28l22-32"/><path d="M2 6h50v24H2zM2 38h50v24H2zM2 70h50v24H2z"/><g class="lab w"><text x="27" y="23">2D</text><text x="27" y="55">3D</text><text x="27" y="87">fused</text></g><path class="p" d="M100 50h60m-12-12 12 12-12 12"/><text class="lab" x="130" y="36">pose</text></svg><div><h3>prism_loc</h3><p>Puts 2D, 3D and fused LiDAR localization behind one output. On synthetic data from one small room, its 2D method found its position in 97 of 100 starts without being told where it was.</p><p class="links"><a href="https://doi.org/10.20944/preprints202610.0391.v2" aria-label="prism_loc paper">Paper</a><a href="https://github.com/kjungmo/prism_loc" aria-label="prism_loc code">Code</a></p></div></li><li><svg viewBox="0 0 180 110" aria-hidden="true"><circle cx="92" cy="66" r="14"/><text class="lab" x="92" y="98">person</text><path class="dd" d="M14 66l12-14 10 26 10-28 10 30 10-26 8 14"/><path class="p" d="M14 66q24-2 38-22t40-22q24 0 38 22t36 22m-12-12 12 12-12 12"/></svg><div><h3>COMPASS</h3><p>Keeps a robot from switching sides again and again when it meets a person. In 250 offline runs it switched at most once per meeting. In the most ambiguous case it did not switch, and neither did a rule that waits until the other side has stayed better for a set time. Always taking the cheapest side switched 98 times on average. The count alone does not show that COMPASS is better.</p><p class="links"><a href="https://doi.org/10.20944/preprints202610.0120.v2" aria-label="COMPASS paper">Paper</a><a href="https://github.com/kjungmo/compass" aria-label="COMPASS code">Code</a></p></div></li><li><svg viewBox="0 0 180 110" aria-hidden="true"><path class="k" d="M74 10h11v22h-11z"/><path class="bl" d="M74 40h11v22h-11z"/><path class="p2" d="M74 70h11v22h-11z"/><path class="k" d="M87 10h11v22h-11z"/><path class="p2" d="M87 40h11v22h-11z"/><path class="g" d="M87 70h11v22h-11z"/><path class="k" d="M100 10h11v22h-11z"/><path class="bl" d="M100 40h11v22h-11z"/><path class="g" d="M100 70h11v22h-11z"/><path class="k" d="M113 10h11v22h-11z"/><path class="p2" d="M113 40h11v22h-11z"/><path class="p2" d="M113 70h11v22h-11z"/><path class="k" d="M126 10h11v22h-11z"/><path class="bl" d="M126 40h11v22h-11z"/><path class="p2" d="M126 70h11v22h-11z"/><path class="k" d="M139 10h11v22h-11z"/><path class="p2" d="M139 40h11v22h-11z"/><path class="p2" d="M139 70h11v22h-11z"/><path class="k" d="M152 10h11v22h-11z"/><path class="bl" d="M152 40h11v22h-11z"/><path class="g" d="M152 70h11v22h-11z"/><path class="k" d="M165 10h11v22h-11z"/><path class="p2" d="M165 40h11v22h-11z"/><path class="p2" d="M165 70h11v22h-11z"/><g class="lab e"><text x="68" y="26">always</text><text x="68" y="56">periodic</text><text x="68" y="86">undecided</text><text x="177" y="109">time →</text></g></svg><div><h3>STRATA</h3><p>Labels the parts of a map that look always blocked or blocked on a schedule, and leaves the rest undecided. In 2,000 cells of synthetic noise, at most 11 were wrongly called periodic with the current default settings. It cannot tell slowly changing noise from a real schedule.</p><p class="links"><a href="https://doi.org/10.20944/preprints202610.2339.v2" aria-label="STRATA paper">Paper</a><a href="https://github.com/kjungmo/strata" aria-label="STRATA code">Code</a></p></div></li></ul></section>
 
-          <article class="card card-link reveal">
-            <div class="card-figure card-figure--tile">
-              <img src="assets/img/strata-e1.png" width="880" height="353" loading="lazy" decoding="async" alt="Evaluation plot from strata: static-map F1 accuracy over time for the 2D grid and 3D voxel backends across low, medium, and high transient-mover densities.">
-            </div>
-            <h3 class="card-name">strata</h3>
-            <p class="card-desc">Pluggable lifelong LiDAR mapping for ROS 2: selectable 2D occupancy / 3D voxel backends, Bayesian persistence with FreMEn periodicity, 6-DoF. Sibling of prism_loc.</p>
-            <div class="card-chips chips">
-              <span class="chip">ROS 2</span><span class="chip">mapping</span><span class="chip">lifelong</span>
-            </div>
-            <a class="stretched" href="https://github.com/kjungmo/strata" aria-label="strata on GitHub"></a>
-            <p class="card-preprint"><a href="https://doi.org/10.20944/preprints202610.2339.v2" aria-label="strata preprint, 2026, DOI">Preprint 2026 · DOI</a></p>
-          </article>
-
-          <article class="card card-link reveal">
-            <div class="card-figure card-figure--tile">
-              <img src="assets/img/compass-costfield.png" width="880" height="377" loading="lazy" decoding="async" alt="Figure from compass: the asymmetric social cost field around a moving person, wider in front than behind, shown at a near and a far prediction horizon. Conceptual diagram, not measured data.">
-            </div>
-            <h3 class="card-name">compass</h3>
-            <p class="card-desc">Commitment-based passing for social robot navigation: temporally consistent left/right passing decisions with lexicographic safety. Nav2 controller plugin, Gazebo testbed, and the paper.</p>
-            <div class="card-chips chips">
-              <span class="chip">Nav2 plugin</span><span class="chip">social navigation</span><span class="chip">paper</span>
-            </div>
-            <a class="stretched" href="https://github.com/kjungmo/compass" aria-label="compass on GitHub"></a>
-            <p class="card-preprint"><a href="https://doi.org/10.20944/preprints202610.0120.v2" aria-label="compass preprint, 2026, DOI">Preprint 2026 · DOI</a></p>
-          </article>
-
-          <article class="card card-link reveal">
-            <div class="card-figure card-figure--tile">
-              <img src="assets/img/semppi-utrap.png" width="880" height="411" loading="lazy" decoding="async" alt="Simulation comparison from se-mppi-nav2: stock MPPI stalls inside a U-shaped obstacle trap while the escape-enabled controller detours around it and reaches the goal.">
-            </div>
-            <h3 class="card-name">se-mppi-nav2</h3>
-            <p class="card-desc">Nav2-native MPPI local controller: online local-minima detection-and-escape plus a CBF safety filter for tracked dynamic obstacles, evaluated on a randomized 1,200-trial benchmark run on a Python 2D mirror of the algorithm.</p>
-            <div class="card-chips chips">
-              <span class="chip">MPPI</span><span class="chip">CBF</span><span class="chip">benchmark</span>
-            </div>
-            <a class="stretched" href="https://github.com/kjungmo/se-mppi-nav2" aria-label="se-mppi-nav2 on GitHub"></a>
-            <p class="card-preprint"><a href="https://doi.org/10.20944/preprints202611.0375.v2" aria-label="se-mppi-nav2 preprint, 2026, DOI">Preprint 2026 · DOI</a></p>
-          </article>
-
-          <article class="card card-link reveal">
-            <figure class="card-fig-wrap">
-              <div class="card-figure">
-                <img src="assets/img/amrstack-demo.png" width="880" height="670" loading="lazy" decoding="async" alt="A* path planned on a SLAM-built office map: simulation demo from amr_stack.">
-              </div>
-              <figcaption class="card-fig-cap">A* path planned on a SLAM-built office map: simulation demo from amr_stack.</figcaption>
-            </figure>
-            <h3 class="card-name">amr_stack</h3>
-            <p class="card-desc">A complete AMR software stack written from scratch: 2D sim, log-odds mapping, scan-matching SLAM, MCL, A*+DWA planning, nav FSM, HRI GUI, all in pure Python plus C++ ROS 2 ports.</p>
-            <div class="card-chips chips">
-              <span class="chip">from scratch</span><span class="chip">SLAM</span><span class="chip">planning</span>
-            </div>
-            <a class="stretched" href="https://github.com/kjungmo/amr_stack" aria-label="amr_stack on GitHub"></a>
-          </article>
-        </div>
-
-        <p class="os-footer">All public, all Apache-2.0 → <a href="https://github.com/kjungmo">github.com/kjungmo</a></p>
-      </div>
-    </section>
-
-    <!-- Field Work -->
-    <section class="section section--band" id="field-work" aria-labelledby="fw-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="fw-title">Selected work, delivered on-site</h2>
-          <p class="section-intro">Client and employer names withheld. What “on-site” meant here: a trip to an overseas factory, a stay at an airport site, exception tracing with field logs and gdb, and fixes made against real hardware.</p>
-        </div>
-
-        <div class="grid grid-field">
-          <article class="card entry reveal" id="fw-platform">
-            <h3 class="entry-title">Delivery-robot platform: C++20 core and ROS 2</h3>
-            <p class="entry-role">Core design and verification; ROS 2 Humble port</p>
-            <p class="entry-period">2026.04-present</p>
-            <ul class="bullets">
-              <li>Designed and verified a middleware-decoupled C++20 robot core for indoor-outdoor delivery robots: communication, task execution, configuration, logging, alarms and health monitoring, with ROS 2 kept at a boundary layer.</li>
-              <li>Picked the IPC layer by measuring three candidates under identical conditions on a Jetson AGX Orin (large-map request latency, message loss, CPU time) and adopted shared memory.</li>
-              <li>Ported the core packages to ROS 2 Humble. For the robot drivers, I ran an AI multi-agent review over the full code of four robot drivers, checked the findings, and fixed confirmed defects in pull requests before porting; a colleague also added commits to those pull requests.</li>
-              <li>Tested putting camera drivers and depth conversion nodes into one container (ROS 2 Composition) with zero-copy transport only on the subscriptions that need it, on one robot, restored after measuring. It stays off by default, because one crashing driver would take the others down.</li>
-              <li>In a long forced-kill test on Jetson Orin (bench without sensors), found and fixed why the watchdog missed alerts for processes that restarted quickly.</li>
-              <li>Driving: used driving logs to separate the causes of slowdowns, weaving and narrow-passage stalls, then improved braking and the local planner. The braking change was field-tested; the local planner is not field-tested yet, and the narrow-passage mode was put on hold, then redesigned.</li>
-            </ul>
-            <p class="entry-note">Ported driver code sits on branches, not main. Only some drivers are confirmed to build, and none is field-tested. Deployment is prepared; there is no multi-robot field deployment record. Localization and mapping modules are a colleague's. Implementation uses AI coding tools; design, interface definition, test conditions, code review and verification are mine.</p>
-            <div class="card-chips chips">
-              <span class="chip">C++20</span><span class="chip">ROS 2</span><span class="chip">iceoryx2</span><span class="chip">Jetson Orin</span>
-            </div>
-          </article>
-          <article class="card entry reveal" id="fw-cad">
-            <h3 class="entry-title">CAD drawings to robot maps</h3>
-            <p class="entry-role">Map tooling for site setup</p>
-            <p class="entry-period">2026.09-10</p>
-            <ul class="bullets">
-              <li>Built a tool chain that turns architectural CAD drawings into control-map layers (GeoJSON, SVG, PNG+YAML) and ROS occupancy maps, classifying walls, doors, auto-doors and tactile paving from layer-name and shape rules.</li>
-              <li>Registered CAD, SLAM and LiDAR data in one frame and wrote the format spec for the control-map files. Drawing cleanup and layer classification run automatically (map export is separate); site setup and per-floor checks stay manual.</li>
-              <li>Handed over as tools plus manuals: a rerun that followed only the manuals reproduced the drawing-cleanup output. The same CAD output seeds a MuJoCo simulation world, auto-doors included.</li>
-            </ul>
-            <p class="entry-note">Not yet applied to a real robot, the control program or other sites.</p>
-            <div class="card-chips chips">
-              <span class="chip">CAD</span><span class="chip">occupancy maps</span><span class="chip">GeoJSON</span><span class="chip">MuJoCo</span>
-            </div>
-          </article>
-          <article class="card entry reveal" id="fw-airport">
-            <h3 class="entry-title">Airport guide robot: external control integration and Android SDK</h3>
-            <p class="entry-role">SDK planning, outsourced-delivery review, then SDK development</p>
-            <p class="entry-period">2024.10-2025.12</p>
-            <ul class="bullets">
-              <li>Planned the control-integration Android SDK from 2024.10. An outsourcing company implemented v1; I wrote the SDK requirements documents (v0.1 to v0.3) and the robot API specification, and reviewed the deliveries through demo-app tests and code review.</li>
-              <li>Agreed the basic integration scope with the control vendor based on the existing robot API. After taking over the source in 2025.06, developed the SDK myself and released v2.0 to v2.3.3 with the features the vendor requested: coordinate and waypoint driving, estimated arrival time, resuming after an alarm reset, and no-go zones.</li>
-              <li>In 2025.09 on site, found why robots did not move from arrival to idle: a legacy GUI module's wait setting was active together with the airport's wait setting. Turned that module off. Separately, after arrivals fell between the vendor's status polls, lengthened the robot-side arrival hold time.</li>
-              <li>Stationed on site 2025.08-2025.10, with trips before and after (2024.12-2025.12). Also defined the operational error-code scheme (subsystem and severity bands) and applied it to the airport module.</li>
-            </ul>
-            <p class="entry-note">The external control server was built by the vendor.</p>
-            <div class="card-chips chips">
-              <span class="chip">Kotlin</span><span class="chip">Android</span><span class="chip">SDK</span><span class="chip">control integration</span>
-            </div>
-          </article>
-          <article class="card entry reveal" id="fw-factory">
-            <h3 class="entry-title">Factory logistics AMR: control-system integration</h3>
-            <p class="entry-role">Robot-side control-system bridge and field exception fixes</p>
-            <p class="entry-period">2022.11-2024.04</p>
-            <ul class="bullets">
-              <li>Agreed manual/auto mode, cancel and pause, and completion-report rules with the customer before coding. Took over the robot-side bridge between the customer's control system (XML) and ROS (Python; first version by a colleague) and wrote its command and alarm rules, and translated PLC return signals into control-system states.</li>
-              <li>Added connection-loss alarms for the control system and the bridge; the control-system alarm clears itself on reconnect.</li>
-              <li>Fixed field exceptions: manual charge reporting, a charge-retry timing conflict, duplicate abort handling and tangled alarm clears. About 19 days on site at an overseas plant in 2023.06, plus remote support, tracing with field logs and gdb.</li>
-            </ul>
-            <p class="entry-note">The control system is the customer's; the PLC and hardware came from partners.</p>
-            <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">Python</span><span class="chip">XML</span><span class="chip">PLC</span>
-            </div>
-          </article>
-          <article class="card entry reveal" id="fw-serving">
-            <h3 class="entry-title">Serving robots: slow-down and stop control, assembly tooling</h3>
-            <p class="entry-role">Feature development and field debugging</p>
-            <p class="entry-period">2022</p>
-            <ul class="bullets">
-              <li>Built a distance-band speed controller (emergency, stop, slow, free) with acceleration limits and emergency braking. Version 1.0 was an internal baseline in 2022.08; deployment parameters were tidied in 2022.12.</li>
-              <li>Built the assembly inspection GUI that checks motors, sensors and LEDs after a robot is assembled (Electron, Node.js, rosbridge) with a colleague who made some screens, and wrote its one-click update's status checks and update script.</li>
-              <li>Wrote an over-the-air update prototype (2022.04), a different job from the one-click update.</li>
-              <li>Set up Ubuntu install images and Debian package naming and build rules.</li>
-            </ul>
-            <p class="entry-note">No after-change measurement exists for the speed controller, and the OTA prototype has no field deployment record.</p>
-            <div class="card-chips chips">
-              <span class="chip">ROS</span><span class="chip">C++</span><span class="chip">Electron</span><span class="chip">Debian</span>
-            </div>
-          </article>
-          <article class="card entry reveal" id="fw-vision">
-            <h3 class="entry-title">3D vision sensor: Windows tools</h3>
-            <p class="entry-role">Researcher, Windows tools</p>
-            <p class="entry-period">2020.12-2021.10</p>
-            <ul class="bullets">
-              <li>Added a multilingual UI structure and a log-level system to a C# WinForms inspection program, and wrote license key generation and validation on top of an existing C++ encryption library.</li>
-              <li>Wrote a one-way relay that passes a PLC value between two PCs over TCP; it ran at a customer site. Supported productization, including IP54 certification preparation and partner coordination.</li>
-            </ul>
-            <div class="card-chips chips">
-              <span class="chip">C#</span><span class="chip">C++</span><span class="chip">.NET</span><span class="chip">PLC</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- How I Work -->
-    <section class="section" id="how-i-work" aria-labelledby="how-title">
-      <div class="container">
-       <div class="how-layout">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="how-title">The system around the model</h2>
-          <p class="section-intro">What sets my work apart is not that I use foundation models. It is the engineering system I build around them, applied on a robot codebase.</p>
-        </div>
-
-        <div class="grid grid-how">
-          <div class="how-item reveal">
-            <h3 class="how-title">Pipelines, not prompts</h3>
-            <p class="how-body">An orchestrator coordinates specialized sub-agents with context isolation per task. The unit of work is a structured task with defined inputs, a verification step, and a record, not a chat.</p>
-          </div>
-          <div class="how-item reveal">
-            <h3 class="how-title">Gates that make AI safe to ship</h3>
-            <p class="how-body">Every commit is auto-reviewed; merges gate on AI review plus ASan/UBSan/TSan sanitizers in CI. The gates don't care who wrote the code, human or model.</p>
-          </div>
-          <div class="how-item reveal">
-            <h3 class="how-title">A platform, not a one-off</h3>
-            <p class="how-body">Custom skills, event hooks, tool integrations, and cross-session memory: a small internal platform with its own standards, repeatable beyond any single project.</p>
-          </div>
-          <div class="how-item reveal">
-            <h3 class="how-title">Judgment about model limits</h3>
-            <p class="how-body">Model output is checked against tests, logs and, where a field test exists, real-robot behavior before I accept it; models are selected per task for reliability; my own FM usage is logged and self-audited.</p>
-          </div>
-        </div>
-       </div>
-
-        <p class="how-footer"><a href="writing/fm-engineering.html">Read the full writeup →</a></p>
-      </div>
-    </section>
-
-    <!-- Writing -->
-    <section class="section section--band section--tight" id="writing" aria-labelledby="writing-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="writing-title">Writing</h2>
-          <p class="section-intro">Long-form on how I engineer, and a deep dive on one flagship project: architecture, contracts, and the tradeoffs behind them.</p>
-        </div>
-
-        <ul class="post-list">
-          <li class="post-item reveal">
-            <a class="post-link" href="writing/fm-engineering.html">
-              <span class="post-meta"><span class="post-kind">ESSAY</span><br>2026</span>
-              <span class="post-title">How I Engineer with Foundation Models on a Robot Codebase</span>
-              <span class="post-dek">Not the prompts: the pipeline, the gates, and the judgment.</span>
-            </a>
-          </li>
-          <li class="post-item reveal">
-            <a class="post-link" href="writing/prism-loc-localization.html">
-              <span class="post-meta"><span class="post-kind">CASE STUDY</span><br>2026</span>
-              <span class="post-title">Inside prism_loc: one map→odom contract for three localizers</span>
-              <span class="post-dek">Why the estimator cores stay middleware-free, how one contract lets three localizers swap in place, and what that costs.</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 class="section-title" id="about-title">About</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-bio reveal">
-            <p>I'm a robotics software engineer in my sixth year, building and field-testing robot software for factory logistics, serving, airport guide and delivery robots.</p>
-            <p>I work at the system level: onboard software, control-system integration, operator apps and communication protocols, not just at the code level. Right now I design and verify the C++20 core of a next-generation delivery-robot platform, ported its core packages and robot drivers to ROS 2 Humble, and prepared its deployment. Implementation uses AI coding tools; design, interface definitions, test conditions, code review, and verification are mine. Before software, I studied German and business and earned trade certifications, and I bring that domain-first habit of thinking to engineering.</p>
-            <p>What drives me is turning robots from research demos into products that actually work on the floor.</p>
-          </div>
-          <div class="about-side reveal">
-            <div class="about-block">
-              <h3>Core stack</h3>
-              <div class="chips">
-                <span class="chip">C++20</span><span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">Kotlin</span><span class="chip">Navigation</span><span class="chip">LiDAR localization (personal projects)</span><span class="chip">Nav2 (personal projects)</span><span class="chip">shared-memory IPC</span><span class="chip">Jetson</span><span class="chip">Linux</span><span class="chip">Debian packaging</span><span class="chip">CI/CD</span><span class="chip">multi-agent AI tooling</span>
-              </div>
-            </div>
-            <div class="about-block">
-              <h3>Languages</h3>
-              <p class="about-langs">Korean (native) · English (professional) · German (B1)</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="in pad" id="writing"><h2>Writing</h2><ul class="post"><li><a href="writing/fm-engineering.html">How I use AI on a robot codebase</a></li><li><a href="writing/prism-loc-localization.html">Inside prism_loc: one map→odom contract for three localizers</a></li></ul></section>
   </main>
-
-  <!-- Contact / Footer -->
-  <footer class="section contact" id="contact" aria-labelledby="contact-title">
-    <div class="contact-waves" aria-hidden="true"></div>
-    <div class="container">
-      <div class="reveal">
-        <h2 id="contact-title">Let's talk robots.</h2>
-        <p class="contact-line">Open to conversations about robotics software, ROS 2 architecture, and AI-native engineering practice.</p>
-        <div class="contact-buttons">
-          <a class="btn btn-primary" href="mailto:kangjmo91@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            Email
-          </a>
-          <a class="btn btn-secondary" href="https://github.com/kjungmo">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            GitHub
-          </a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/mrkangjmo/">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
-            LinkedIn
-          </a>
-        </div>
-        <p class="smallprint">© 2026 Jung Mo Kang · No framework, no trackers · <a href="https://github.com/kjungmo/kjungmo.github.io">Source on GitHub</a></p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      // Mobile nav disclosure
-      var toggle = document.querySelector('.nav-toggle');
-      var nav = document.getElementById('primary-nav');
-      if (toggle && nav) {
-        var closeNav = function () {
-          nav.classList.remove('is-open');
-          toggle.setAttribute('aria-expanded', 'false');
-        };
-        toggle.addEventListener('click', function () {
-          var open = nav.classList.toggle('is-open');
-          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        });
-        nav.addEventListener('click', function (e) {
-          if (e.target.closest('a')) { closeNav(); }
-        });
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape') { closeNav(); }
-        });
-        document.addEventListener('click', function (e) {
-          if (!nav.contains(e.target) && !toggle.contains(e.target)) { closeNav(); }
-        });
-      }
-
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var els = document.querySelectorAll('.reveal');
-      var revealAll = function () {
-        els.forEach(function (el) { el.classList.add('is-visible'); });
-      };
-      if (reduce || !('IntersectionObserver' in window)) {
-        revealAll();
-      } else {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
-          });
-        }, { rootMargin: '0px 0px -80px 0px', threshold: 0.1 });
-        els.forEach(function (el) { io.observe(el); });
-        // Failsafe: content is never left gated behind a transition. If the
-        // observer never fires (headless capture, hidden tab, prerender),
-        // reveal everything once load settles.
-        window.addEventListener('load', function () { setTimeout(revealAll, 1000); });
-      }
-
-      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a[href^="#"]'));
-      var sections = navLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
-      if ('IntersectionObserver' in window) {
-        var spy = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) {
-              navLinks.forEach(function (a) { a.removeAttribute('aria-current'); });
-              var id = e.target.getAttribute('id');
-              var active = navLinks.filter(function (a) { return a.getAttribute('href') === '#' + id; })[0];
-              if (active) { active.setAttribute('aria-current', 'true'); }
-            }
-          });
-        }, { rootMargin: '-' + (window.innerHeight >> 1) + 'px 0px -' + (window.innerHeight >> 1) + 'px 0px' });
-        sections.forEach(function (s) { if (s) spy.observe(s); });
-      }
-    })();
-  </script>
+  <footer class="dark" id="contact"><div class="in"><h2>Contact</h2><p class="mail">Email me to talk about robot software.</p><p class="act"><a class="btn" href="mailto:kangjmo91@gmail.com">Email</a><a href="https://github.com/kjungmo">GitHub</a><a href="https://www.linkedin.com/in/mrkangjmo">LinkedIn</a></p><p class="note">The robots on this page are drawings, not real products.</p></div></footer>
 </body>
 </html>
